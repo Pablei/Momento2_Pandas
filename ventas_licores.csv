@@ -1,0 +1,1001 @@
+Cliente,Producto,Precio,Ciudad,Vendedor,Fecha,Estado,Cantidad,Valor de venta,Comision
+Elizabeth Sánchez,Aguardiente,25000,La Gloria,Yohana Elsa Castro,2025-09-17,pendiente,2,50000,2500.0
+Cristina Claudia Corredor,Aguardiente,25000,Yavaraté,Yohana Elsa Castro,2025-08-08,cerrado,19,475000,23750.0
+Diana Pinto Amaya,Vodka,70000,San José,Nubia Alexandra Villamizar López,2025-07-20,pendiente,16,1120000,56000.0
+María Durán,Vino tinto,60000,Chinavita,Alexander Felipe Martínez González,2025-07-02,cerrado,6,360000,18000.0
+Patricia Díaz,Ginebra,65000,San José de Pare,Hugo Burbano,2025-09-17,cancelado,10,650000,32500.0
+Rosa María Rentería,Vino tinto,60000,Montebello,Roger Juan García Franco,2025-07-25,cancelado,11,660000,33000.0
+Santiago Alberto Salazar Londoño,Champagne,120000,Silvia,Nubia Alexandra Villamizar López,2025-07-08,cerrado,6,720000,36000.0
+Xiomara García Hernández,Vino tinto,60000,Belén de Umbría,Ángela Paola Uribe,2025-07-08,cancelado,19,1140000,57000.0
+Alfredo Alonso Mendoza Bernal,Aguardiente,25000,Cartagena del Chairá,Yohana Elsa Castro,2025-07-18,pendiente,4,100000,5000.0
+Luisa Márquez Álvarez,Vodka,70000,Morelia,Roger Juan García Franco,2025-07-11,pendiente,12,840000,42000.0
+Edgar Mena García,Aguardiente,25000,Colón,Luis Orlando Herrera,2025-08-06,cerrado,4,100000,5000.0
+Néstor Monsalve Ríos,Champagne,120000,Curití,Yohana Elsa Castro,2025-08-09,cerrado,11,1320000,66000.0
+Luz Graciela Cerón Cortés,Tequila,85000,Córdoba,Hugo Burbano,2025-08-19,cancelado,18,1530000,76500.0
+Rafael Olaya Díaz,Ginebra,65000,Piojó,Ángela Paola Uribe,2025-07-13,cerrado,17,1105000,55250.0
+María Cindy Ramírez Salcedo,Cerveza,4000,Piedecuesta,Nubia Alexandra Villamizar López,2025-09-20,cerrado,13,52000,2600.0
+Patricia Velasco,Champagne,120000,Barranquilla,Julio Raúl Agudelo,2025-07-31,cancelado,15,1800000,90000.0
+Silvia Emilia Chaparro,Vodka,70000,Argelia,Luis Orlando Herrera,2025-07-13,cerrado,13,910000,45500.0
+Janneth Sánchez Ramos,Vodka,70000,Contratación,María Rivera Vargas,2025-08-24,pendiente,13,910000,45500.0
+Isabel Patiño Ramírez,Vodka,70000,Carmen del Darién,Hugo Burbano,2025-08-11,cancelado,10,700000,35000.0
+William Valencia,Ginebra,65000,Villanueva,Roger Juan García Franco,2025-08-05,cancelado,13,845000,42250.0
+Enrique Gonzáles Daza,Champagne,120000,Momil,Hugo Burbano,2025-09-06,cancelado,4,480000,24000.0
+Carlos Bravo,Whisky,90000,San Francisco,Julio Raúl Agudelo,2025-09-21,pendiente,9,810000,40500.0
+Miguel Carlos Chaparro,Vino tinto,60000,Ariguaní,Julio Raúl Agudelo,2025-07-04,pendiente,13,780000,39000.0
+Adela Lucía Obando,Champagne,120000,El Litoral del San Juan,Nubia Alexandra Villamizar López,2025-09-07,pendiente,4,480000,24000.0
+Camila Sierra,Vino tinto,60000,Chipaque,Yohana Elsa Castro,2025-07-11,cancelado,3,180000,9000.0
+Adriana Melissa Rangel,Tequila,85000,Ibagué,Julio Raúl Agudelo,2025-08-20,pendiente,13,1105000,55250.0
+Jair Diego Rojas,Ron,45000,San José de Cúcuta,María Rivera Vargas,2025-07-26,pendiente,12,540000,27000.0
+Edwin Murillo,Champagne,120000,Santa Rosa de Osos,Ángela Paola Uribe,2025-09-10,pendiente,5,600000,30000.0
+Óscar Herrera Sánchez,Whisky,90000,Fortul,Hugo Burbano,2025-08-29,cancelado,3,270000,13500.0
+Antonio Sandoval,Ron,45000,Pijiño del Carmen,Julio Raúl Agudelo,2025-09-16,cerrado,2,90000,4500.0
+Jhonatan Luis Oviedo,Aguardiente,25000,Riosucio,Luis Orlando Herrera,2025-08-30,cerrado,15,375000,18750.0
+Maritza Triana Morales,Champagne,120000,La Unión,Alexander Felipe Martínez González,2025-09-15,cerrado,12,1440000,72000.0
+Luis Fernando Páez,Ginebra,65000,El Espino,Roger Juan García Franco,2025-08-26,pendiente,10,650000,32500.0
+María Elvia López,Champagne,120000,Cocorná,Alexander Felipe Martínez González,2025-07-26,cancelado,19,2280000,114000.0
+Cecilia Díaz Vera,Whisky,90000,Puerto Nare,Nubia Alexandra Villamizar López,2025-08-12,cancelado,2,180000,9000.0
+Jaider Maldonado Guerrero,Cerveza,4000,Puerto Nariño,Ángela Paola Uribe,2025-07-30,pendiente,13,52000,2600.0
+Robert Andrés Vásquez,Tequila,85000,Puracé,Roger Juan García Franco,2025-08-12,pendiente,7,595000,29750.0
+Eliana Amanda Torres Rodríguez,Whisky,90000,Granada,Ángela Paola Uribe,2025-08-04,pendiente,3,270000,13500.0
+Esther María Carvajal,Tequila,85000,Anorí,Roger Juan García Franco,2025-07-19,cancelado,5,425000,21250.0
+Elizabeth Restrepo Ramírez,Vino blanco,55000,Marsella,Hugo Burbano,2025-08-27,cerrado,16,880000,44000.0
+Lucía Guerrero Chávez,Aguardiente,25000,San Agustín,Julio Raúl Agudelo,2025-09-08,cerrado,2,50000,2500.0
+Andrea Flórez Vélez,Tequila,85000,Aquitania,Yohana Elsa Castro,2025-07-16,pendiente,11,935000,46750.0
+David Andrés Hernández,Whisky,90000,Atrato,Hugo Burbano,2025-07-31,cancelado,6,540000,27000.0
+Smith Anderson Gómez,Cerveza,4000,Manzanares,Luis Orlando Herrera,2025-07-31,cancelado,10,40000,2000.0
+Lucila Claudia Marín Bernal,Vino blanco,55000,Aguadas,Nubia Alexandra Villamizar López,2025-08-04,pendiente,4,220000,11000.0
+Tatiana Guzmán,Cerveza,4000,Pana Pana,Hugo Burbano,2025-07-25,pendiente,13,52000,2600.0
+Felipe Maldonado,Tequila,85000,Ocaña,Alexander Felipe Martínez González,2025-09-05,pendiente,15,1275000,63750.0
+Guillermo Torres,Whisky,90000,Zarzal,Julio Raúl Agudelo,2025-07-13,cancelado,15,1350000,67500.0
+Willian Martínez Ardila,Tequila,85000,Ragonvalia,Edgar Javier Gómez,2025-08-11,cancelado,16,1360000,68000.0
+Angie Valentina Arenas,Vodka,70000,Iles,Hugo Burbano,2025-08-02,cerrado,8,560000,28000.0
+Miguel José Duque,Vino tinto,60000,Chivor,Edgar Javier Gómez,2025-08-09,cancelado,6,360000,18000.0
+Joaquín Cristian Rodríguez,Vodka,70000,Anzoátegui,Edgar Javier Gómez,2025-08-06,pendiente,2,140000,7000.0
+Mario Rivera Palacios,Vino tinto,60000,Güepsa,Julio Raúl Agudelo,2025-08-21,pendiente,15,900000,45000.0
+Andrés Augusto Garcés,Whisky,90000,Paz de Río,Roger Juan García Franco,2025-07-09,cerrado,17,1530000,76500.0
+Carlos Neider Becerra Niño,Ron,45000,Támesis,Julio Raúl Agudelo,2025-07-20,cancelado,13,585000,29250.0
+Jaime Alfredo Pinzón,Ron,45000,El Cantón del San Pablo,Ángela Paola Uribe,2025-09-09,cerrado,8,360000,18000.0
+Tatiana Marina Muñoz Ramírez,Cerveza,4000,Ráquira,Alexander Felipe Martínez González,2025-07-08,cerrado,6,24000,1200.0
+Elsa Valencia,Vino blanco,55000,Buenaventura,Alexander Felipe Martínez González,2025-07-06,pendiente,11,605000,30250.0
+Lucía Arrieta,Champagne,120000,Montebello,Roger Juan García Franco,2025-08-20,cerrado,10,1200000,60000.0
+Marcela Martínez,Vodka,70000,Acacías,Luis Orlando Herrera,2025-07-01,pendiente,16,1120000,56000.0
+José Danilo Quintero Álvarez,Vino tinto,60000,Trinidad,Yohana Elsa Castro,2025-08-02,cerrado,3,180000,9000.0
+Javier Bustos,Champagne,120000,El Peñol,Ángela Paola Uribe,2025-08-15,pendiente,11,1320000,66000.0
+Fernando Mauricio Reyes Mejía,Tequila,85000,San Juan de Arama,Luis Orlando Herrera,2025-09-17,pendiente,2,170000,8500.0
+Milena Alvarado Gaitán,Vino tinto,60000,El Peñón,Luis Orlando Herrera,2025-07-05,cancelado,2,120000,6000.0
+Mauricio Luis Rosero Ospina,Vino tinto,60000,Policarpa,Edgar Javier Gómez,2025-07-11,cerrado,2,120000,6000.0
+Nancy Magdalena Campo,Tequila,85000,San Pedro de Cartago,Luis Orlando Herrera,2025-07-30,cancelado,13,1105000,55250.0
+Rosa Juana Niño Rivera,Champagne,120000,Palestina,Edgar Javier Gómez,2025-08-07,cerrado,10,1200000,60000.0
+Juliana Adriana Hernández Correa,Vodka,70000,Anolaima,Nubia Alexandra Villamizar López,2025-09-17,pendiente,13,910000,45500.0
+Katherine Rodríguez,Ron,45000,Corinto,Yohana Elsa Castro,2025-07-16,cerrado,10,450000,22500.0
+Alexandra María Cortés,Vodka,70000,San José del Guaviare,Julio Raúl Agudelo,2025-08-03,cancelado,3,210000,10500.0
+Lilia Yuliana Álvarez Sánchez,Tequila,85000,Armenia,Julio Raúl Agudelo,2025-09-03,cerrado,3,255000,12750.0
+Diana Paola Osorio,Cerveza,4000,Sandoná,Edgar Javier Gómez,2025-07-01,cancelado,13,52000,2600.0
+Nelson Trujillo Martínez,Vodka,70000,Quibdó,Yohana Elsa Castro,2025-07-15,cancelado,16,1120000,56000.0
+Juan Parra Henao,Ron,45000,Chitaraque,Roger Juan García Franco,2025-07-22,pendiente,4,180000,9000.0
+Isabel Montoya,Ginebra,65000,El Colegio,Edgar Javier Gómez,2025-07-22,cancelado,14,910000,45500.0
+Segundo Andrés Mendoza Cuesta,Vino blanco,55000,Honda,Luis Orlando Herrera,2025-08-20,pendiente,19,1045000,52250.0
+Katerine Patricia Valencia,Whisky,90000,Chita,Roger Juan García Franco,2025-07-05,cerrado,10,900000,45000.0
+Edwin Dario Becerra,Vino blanco,55000,Montelíbano,Hugo Burbano,2025-08-20,pendiente,15,825000,41250.0
+Amparo Suárez,Cerveza,4000,Icononzo,Nubia Alexandra Villamizar López,2025-09-22,cerrado,19,76000,3800.0
+Oswaldo Jhon Correa,Aguardiente,25000,Ambalema,Yohana Elsa Castro,2025-07-12,cerrado,9,225000,11250.0
+James Salcedo,Tequila,85000,Silos,Hugo Burbano,2025-08-03,cancelado,14,1190000,59500.0
+Julio Enrique Galeano,Whisky,90000,Istmina,Julio Raúl Agudelo,2025-08-28,pendiente,13,1170000,58500.0
+Óscar Julio Puentes Carvajal,Tequila,85000,El Charco,Edgar Javier Gómez,2025-09-18,pendiente,17,1445000,72250.0
+Milena Salamanca Castro,Ginebra,65000,Cartagena de Indias,María Rivera Vargas,2025-08-04,pendiente,16,1040000,52000.0
+Isabel Nelsy Moreno Sánchez,Whisky,90000,Arauca,Yohana Elsa Castro,2025-08-16,cerrado,6,540000,27000.0
+Julián David Blanco,Ron,45000,Colosó,Julio Raúl Agudelo,2025-09-20,cerrado,12,540000,27000.0
+Gregorio Garzón Luna,Ron,45000,Belén de Umbría,Alexander Felipe Martínez González,2025-07-15,cancelado,7,315000,15750.0
+Carlos Gustavo Ramos,Tequila,85000,Encino,Ángela Paola Uribe,2025-07-01,pendiente,8,680000,34000.0
+Marcela Elsa Valderrama,Vodka,70000,Monguí,Julio Raúl Agudelo,2025-09-06,pendiente,2,140000,7000.0
+Víctor Yeison Londoño,Tequila,85000,Bolívar,Roger Juan García Franco,2025-07-15,cancelado,5,425000,21250.0
+Gabriela Liliana Loaiza,Vino blanco,55000,Valparaíso,Luis Orlando Herrera,2025-08-28,pendiente,17,935000,46750.0
+Álvaro Juan Gamboa,Whisky,90000,Contadero,Alexander Felipe Martínez González,2025-09-02,cancelado,17,1530000,76500.0
+Anyi Marcela Trujillo,Vino blanco,55000,Amagá,Roger Juan García Franco,2025-08-05,cancelado,5,275000,13750.0
+José Omar Rojas Arboleda,Whisky,90000,Ipiales,Luis Orlando Herrera,2025-08-07,cerrado,16,1440000,72000.0
+Gloria María Blanco Carrillo,Ginebra,65000,Santa Bárbara,Alexander Felipe Martínez González,2025-09-12,cancelado,13,845000,42250.0
+Juan Rodríguez,Vino tinto,60000,Fuente de Oro,María Rivera Vargas,2025-08-23,cancelado,4,240000,12000.0
+Carolina Ofelia Ramírez,Ron,45000,Angostura,Julio Raúl Agudelo,2025-09-11,cancelado,18,810000,40500.0
+Amalia Yaneth Serna,Tequila,85000,Buenavista,Roger Juan García Franco,2025-07-12,pendiente,10,850000,42500.0
+Juan Guzmán Montes,Whisky,90000,La Argentina,Roger Juan García Franco,2025-07-19,cancelado,13,1170000,58500.0
+Pablo Juan Navarro Delgado,Whisky,90000,Pueblo Rico,Luis Orlando Herrera,2025-07-05,cerrado,10,900000,45000.0
+Antonio Manuel Buitrago Chacón,Vino tinto,60000,Fortul,Nubia Alexandra Villamizar López,2025-09-14,pendiente,9,540000,27000.0
+José Alexander Valencia Rivera,Aguardiente,25000,Chinavita,Edgar Javier Gómez,2025-08-04,cancelado,13,325000,16250.0
+Luz Agudelo Martínez,Ron,45000,Villanueva,Yohana Elsa Castro,2025-07-28,cancelado,3,135000,6750.0
+Yolanda Sanabria Gómez,Vino blanco,55000,Puerto Santander,Roger Juan García Franco,2025-08-03,cerrado,8,440000,22000.0
+Cristina Wendy Bedoya Salcedo,Aguardiente,25000,Carepa,Yohana Elsa Castro,2025-09-07,pendiente,18,450000,22500.0
+Álvaro José Valencia Rico,Aguardiente,25000,Guacarí,Edgar Javier Gómez,2025-08-27,cerrado,12,300000,15000.0
+Arbey Solano,Vino blanco,55000,Gámbita,Roger Juan García Franco,2025-07-20,cancelado,2,110000,5500.0
+Wilson José Pinto Guerrero,Vino tinto,60000,El Doncello,María Rivera Vargas,2025-09-12,pendiente,13,780000,39000.0
+Patricia Restrepo Álvarez,Vino tinto,60000,Restrepo,Roger Juan García Franco,2025-07-28,pendiente,11,660000,33000.0
+Luis García,Aguardiente,25000,Pueblorrico,Julio Raúl Agudelo,2025-09-11,cancelado,10,250000,12500.0
+Leidy Elena Díaz,Vodka,70000,Pijao,Julio Raúl Agudelo,2025-08-02,cancelado,17,1190000,59500.0
+Efrain González Murcia,Ginebra,65000,La Apartada,Hugo Burbano,2025-08-08,cancelado,3,195000,9750.0
+Ana Gloria Sánchez,Champagne,120000,Nariño,Nubia Alexandra Villamizar López,2025-07-19,pendiente,17,2040000,102000.0
+Patricia López,Aguardiente,25000,El Roble,Ángela Paola Uribe,2025-07-28,cerrado,8,200000,10000.0
+Sandra Patricia Acosta Jiménez,Tequila,85000,Bolívar,Alexander Felipe Martínez González,2025-07-15,cancelado,14,1190000,59500.0
+Gerardo Henao,Whisky,90000,Túquerres,Ángela Paola Uribe,2025-09-12,cancelado,3,270000,13500.0
+Alexander Correa,Cerveza,4000,Unión Panamericana,Edgar Javier Gómez,2025-08-21,cerrado,4,16000,800.0
+Andrés Jesús Gómez González,Ginebra,65000,Guaranda,Luis Orlando Herrera,2025-09-12,pendiente,11,715000,35750.0
+Linda Magda Anaya Torres,Champagne,120000,Tipacoque,Edgar Javier Gómez,2025-07-30,cerrado,4,480000,24000.0
+Vanessa Cortés Palacios,Whisky,90000,Angelópolis,Roger Juan García Franco,2025-07-27,cerrado,6,540000,27000.0
+Ingrid Leal,Vino tinto,60000,González,Hugo Burbano,2025-07-28,cancelado,15,900000,45000.0
+Estiven Martínez,Champagne,120000,Campamento,Julio Raúl Agudelo,2025-08-19,cerrado,8,960000,48000.0
+Viviana Luz Mercado Arias,Vodka,70000,Icononzo,Nubia Alexandra Villamizar López,2025-07-14,pendiente,4,280000,14000.0
+Dora Victoria Mesa Álvarez,Tequila,85000,El Litoral del San Juan,Luis Orlando Herrera,2025-08-29,cerrado,3,255000,12750.0
+Melissa Pérez Suárez,Vino tinto,60000,Candelaria,Nubia Alexandra Villamizar López,2025-09-02,cerrado,13,780000,39000.0
+Camilo Cuéllar Castellanos,Vino blanco,55000,Marulanda,Alexander Felipe Martínez González,2025-08-01,pendiente,6,330000,16500.0
+Eugenia Rodríguez,Aguardiente,25000,Cacahual,Roger Juan García Franco,2025-08-27,cancelado,17,425000,21250.0
+Claudia Valderrama Castillo,Cerveza,4000,Sogamoso,Hugo Burbano,2025-07-06,cerrado,19,76000,3800.0
+Luis Harold Mendoza Gaitán,Ron,45000,Santo Tomás,Yohana Elsa Castro,2025-09-21,cerrado,9,405000,20250.0
+Valentina Quiroga,Aguardiente,25000,Villanueva,Roger Juan García Franco,2025-08-02,cancelado,11,275000,13750.0
+Mauricio Andrés Pérez Herrera,Ron,45000,Tocaima,Ángela Paola Uribe,2025-07-25,cancelado,11,495000,24750.0
+Jair Guillermo Osorio,Cerveza,4000,Aldana,Ángela Paola Uribe,2025-08-29,cerrado,10,40000,2000.0
+José Gustavo Castro,Ginebra,65000,San José de Toluviejo,Ángela Paola Uribe,2025-08-22,cerrado,15,975000,48750.0
+Omaira Vásquez,Champagne,120000,San Mateo,Hugo Burbano,2025-09-16,cerrado,13,1560000,78000.0
+Andrés Osorio,Ron,45000,Carmen de Carupa,Hugo Burbano,2025-08-26,cancelado,12,540000,27000.0
+Silvia Ceballos Villegas,Vino tinto,60000,Tesalia,Hugo Burbano,2025-09-01,cancelado,15,900000,45000.0
+César Toro Yepes,Champagne,120000,Linares,Nubia Alexandra Villamizar López,2025-08-25,cerrado,14,1680000,84000.0
+Margarita Liliana Córdoba,Vodka,70000,Manaure,Nubia Alexandra Villamizar López,2025-08-29,cancelado,17,1190000,59500.0
+José Víctor Carrillo Castañeda,Ginebra,65000,Santacruz,Hugo Burbano,2025-09-08,pendiente,3,195000,9750.0
+Jairo Jairo Narváez Mendoza,Ginebra,65000,Angostura,Edgar Javier Gómez,2025-09-12,cerrado,16,1040000,52000.0
+Carlos Sergio Cruz,Aguardiente,25000,Tibasosa,Hugo Burbano,2025-07-01,pendiente,10,250000,12500.0
+Walter Andrés Blanco,Vino tinto,60000,Puerto Santander,Luis Orlando Herrera,2025-08-27,cerrado,11,660000,33000.0
+Germán Mauricio Vargas Fonseca,Aguardiente,25000,Contadero,Luis Orlando Herrera,2025-07-31,cancelado,13,325000,16250.0
+Marcela Elena Rosero,Vino blanco,55000,Morales,Yohana Elsa Castro,2025-07-14,cancelado,9,495000,24750.0
+Hernán Diego Bermúdez,Ron,45000,Canalete,Nubia Alexandra Villamizar López,2025-08-21,pendiente,9,405000,20250.0
+Antonio Andrés García Barbosa,Champagne,120000,San Vicente del Caguán,Alexander Felipe Martínez González,2025-09-19,cerrado,14,1680000,84000.0
+Alberto Ballesteros Gómez,Champagne,120000,Salgar,Ángela Paola Uribe,2025-08-16,cerrado,13,1560000,78000.0
+Hernando Robinson Gómez,Whisky,90000,Tibacuy,Yohana Elsa Castro,2025-07-19,cancelado,5,450000,22500.0
+Sofía Elizabeth Molina Sánchez,Cerveza,4000,Magangué,Ángela Paola Uribe,2025-07-02,pendiente,2,8000,400.0
+Andrea Mendoza,Tequila,85000,Quibdó,Hugo Burbano,2025-09-16,pendiente,19,1615000,80750.0
+Clara Judith Jiménez Torres,Whisky,90000,San Martín,Ángela Paola Uribe,2025-08-28,pendiente,10,900000,45000.0
+María Carolina Amaya Correa,Champagne,120000,Yacopí,Alexander Felipe Martínez González,2025-09-08,cerrado,19,2280000,114000.0
+Alfonso Silva,Whisky,90000,La Playa,Luis Orlando Herrera,2025-07-09,cancelado,16,1440000,72000.0
+Magdalena Ospina Restrepo,Champagne,120000,Chalán,Alexander Felipe Martínez González,2025-07-05,cancelado,5,600000,30000.0
+Mary Adriana Muñoz,Aguardiente,25000,Barbosa,Luis Orlando Herrera,2025-09-16,pendiente,8,200000,10000.0
+Karen Ester Blanco Castillo,Ginebra,65000,La Tebaida,Julio Raúl Agudelo,2025-09-09,pendiente,13,845000,42250.0
+María García,Cerveza,4000,Santa María,María Rivera Vargas,2025-07-03,cerrado,11,44000,2200.0
+Richard Jairo Palacios,Ginebra,65000,La Vega,Julio Raúl Agudelo,2025-08-24,pendiente,15,975000,48750.0
+Luz Barreto Vergara,Vodka,70000,Fredonia,Yohana Elsa Castro,2025-07-17,cancelado,16,1120000,56000.0
+Claudia María Castrillón,Ginebra,65000,Armenia,Edgar Javier Gómez,2025-07-03,pendiente,13,845000,42250.0
+Gladys Muñoz Pérez,Whisky,90000,El Carmen,Roger Juan García Franco,2025-07-09,pendiente,5,450000,22500.0
+Cecilia Luz Fuentes,Ron,45000,Cajicá,Nubia Alexandra Villamizar López,2025-08-27,cancelado,7,315000,15750.0
+Andrés Quintero,Ron,45000,Santa Marta,María Rivera Vargas,2025-07-30,cerrado,5,225000,11250.0
+Amanda González Garcés,Tequila,85000,La Ceja,María Rivera Vargas,2025-08-08,cerrado,6,510000,25500.0
+Gisela Paola Vergara,Vodka,70000,Riosucio,Nubia Alexandra Villamizar López,2025-08-17,cerrado,7,490000,24500.0
+Janeth Pineda Gallego,Vino tinto,60000,Silvia,María Rivera Vargas,2025-09-03,cancelado,6,360000,18000.0
+María Vallejo Díaz,Whisky,90000,Tibirita,Ángela Paola Uribe,2025-08-19,cancelado,6,540000,27000.0
+Claudia Aura Camacho,Ginebra,65000,Pensilvania,Yohana Elsa Castro,2025-07-27,cerrado,4,260000,13000.0
+Mary María Álvarez,Tequila,85000,Arauquita,Alexander Felipe Martínez González,2025-08-20,cerrado,14,1190000,59500.0
+Marcela Amanda Rodríguez,Ginebra,65000,Nemocón,Nubia Alexandra Villamizar López,2025-08-20,cancelado,13,845000,42250.0
+Jaime Omar Díaz,Aguardiente,25000,Montería,Roger Juan García Franco,2025-08-24,cancelado,13,325000,16250.0
+Juan Martínez Vanegas,Aguardiente,25000,Acacías,Julio Raúl Agudelo,2025-07-22,cerrado,12,300000,15000.0
+María Diana Martínez Castro,Ron,45000,Villapinzón,Ángela Paola Uribe,2025-08-14,cerrado,12,540000,27000.0
+Daniel Hugo Bustos,Aguardiente,25000,Pueblo Bello,Ángela Paola Uribe,2025-08-07,cancelado,12,300000,15000.0
+Andrés Sarmiento Saavedra,Tequila,85000,Barrancas,Hugo Burbano,2025-09-10,cerrado,18,1530000,76500.0
+Tomás Sánchez,Ron,45000,Elías,María Rivera Vargas,2025-07-21,pendiente,13,585000,29250.0
+Sofía Judith Osorio,Ginebra,65000,San Pelayo,Nubia Alexandra Villamizar López,2025-07-21,cancelado,5,325000,16250.0
+Iván Mejía Galvis,Tequila,85000,Campohermoso,Yohana Elsa Castro,2025-07-29,pendiente,16,1360000,68000.0
+Luz Esperanza Barragán Díaz,Aguardiente,25000,Puerto Escondido,María Rivera Vargas,2025-07-27,cerrado,12,300000,15000.0
+Javier David Vega Suárez,Whisky,90000,San Felipe,Roger Juan García Franco,2025-08-19,cancelado,16,1440000,72000.0
+Diana Yepes,Tequila,85000,Castilla la Nueva,Nubia Alexandra Villamizar López,2025-08-10,pendiente,5,425000,21250.0
+José Cruz Alfonso,Ron,45000,Chiquinquirá,Edgar Javier Gómez,2025-07-11,cerrado,3,135000,6750.0
+Raúl Duque,Vino blanco,55000,La Chorrera,Luis Orlando Herrera,2025-08-09,pendiente,12,660000,33000.0
+Dario Rosero Vargas,Ginebra,65000,Hobo,María Rivera Vargas,2025-09-17,cerrado,14,910000,45500.0
+Fernando Carlos Gaitán,Whisky,90000,Zapatoca,Luis Orlando Herrera,2025-07-01,cancelado,12,1080000,54000.0
+Enrique José Carvajal López,Aguardiente,25000,Tota,Edgar Javier Gómez,2025-08-07,cerrado,5,125000,6250.0
+Marcela Paula Garzón,Aguardiente,25000,Puente Nacional,Luis Orlando Herrera,2025-07-31,cerrado,15,375000,18750.0
+Leonel Sierra,Vino tinto,60000,Gama,Julio Raúl Agudelo,2025-07-24,pendiente,4,240000,12000.0
+Armando Londoño,Ron,45000,Anzá,María Rivera Vargas,2025-09-03,cerrado,17,765000,38250.0
+Adrián Trujillo,Aguardiente,25000,Villagómez,Hugo Burbano,2025-07-12,cancelado,15,375000,18750.0
+Juan Ernesto Sánchez García,Vino tinto,60000,La Argentina,Edgar Javier Gómez,2025-09-13,cancelado,4,240000,12000.0
+Alfredo Tamayo Guerrero,Ginebra,65000,La Capilla,Hugo Burbano,2025-07-24,pendiente,17,1105000,55250.0
+Angélica Pabón Mosquera,Champagne,120000,Yavaraté,Nubia Alexandra Villamizar López,2025-08-08,cerrado,11,1320000,66000.0
+María Esperanza Vega Páez,Cerveza,4000,Guayabal de Síquima,Ángela Paola Uribe,2025-09-10,pendiente,3,12000,600.0
+Fabián Hernández,Aguardiente,25000,Quipile,Alexander Felipe Martínez González,2025-08-02,pendiente,12,300000,15000.0
+Jesús Romero Figueroa,Ginebra,65000,Purísima de la Concepción,Nubia Alexandra Villamizar López,2025-08-04,cancelado,3,195000,9750.0
+María Palacios Gómez,Ginebra,65000,Florida,Luis Orlando Herrera,2025-09-14,cerrado,6,390000,19500.0
+Diana Bolaños,Cerveza,4000,Mirití - Paraná,Edgar Javier Gómez,2025-09-04,cancelado,7,28000,1400.0
+Jhoan Guerra,Tequila,85000,Chalán,María Rivera Vargas,2025-07-22,cerrado,14,1190000,59500.0
+José López,Tequila,85000,Fonseca,Ángela Paola Uribe,2025-07-18,cancelado,16,1360000,68000.0
+Daniel Gilberto Jiménez,Cerveza,4000,El Tarra,María Rivera Vargas,2025-07-24,cancelado,8,32000,1600.0
+Viviana Danna Prieto,Ginebra,65000,Tipacoque,Edgar Javier Gómez,2025-09-14,pendiente,2,130000,6500.0
+Verónica Martínez Lozano,Vino blanco,55000,Pachavita,Nubia Alexandra Villamizar López,2025-08-28,cerrado,17,935000,46750.0
+Enrique Torres Contreras,Whisky,90000,Bagadó,María Rivera Vargas,2025-08-24,cerrado,16,1440000,72000.0
+Javier Leonardo Garzón,Tequila,85000,Ocamonte,Hugo Burbano,2025-07-19,pendiente,9,765000,38250.0
+Jesús Medina González,Vino tinto,60000,Pelaya,María Rivera Vargas,2025-09-21,pendiente,3,180000,9000.0
+Amparo Moreno Sarmiento,Champagne,120000,Los Andes,Roger Juan García Franco,2025-08-30,pendiente,17,2040000,102000.0
+Gustavo Monsalve,Champagne,120000,San Eduardo,Hugo Burbano,2025-08-11,pendiente,15,1800000,90000.0
+Hernán José Fernández Arias,Aguardiente,25000,Arcabuco,Alexander Felipe Martínez González,2025-07-06,cancelado,6,150000,7500.0
+Camila Milena Ramos,Ron,45000,Rioblanco,Yohana Elsa Castro,2025-08-24,cancelado,2,90000,4500.0
+Yolima Cielo Muñoz Hurtado,Cerveza,4000,Toledo,María Rivera Vargas,2025-08-17,pendiente,12,48000,2400.0
+Eliana Montes Ortiz,Vodka,70000,Yavaraté,Roger Juan García Franco,2025-07-13,cerrado,12,840000,42000.0
+Fredy Hernández,Tequila,85000,San José de Toluviejo,Edgar Javier Gómez,2025-07-02,cancelado,10,850000,42500.0
+Laura Leonor Pabón Rodríguez,Aguardiente,25000,Ovejas,Hugo Burbano,2025-09-02,cancelado,17,425000,21250.0
+Pablo Díaz,Champagne,120000,Páez,Luis Orlando Herrera,2025-08-21,cerrado,8,960000,48000.0
+Juan John Galvis Loaiza,Ginebra,65000,San Alberto,Alexander Felipe Martínez González,2025-08-18,cancelado,14,910000,45500.0
+Javier Monsalve,Whisky,90000,Sabanalarga,Edgar Javier Gómez,2025-08-18,cancelado,16,1440000,72000.0
+Eugenia Gloria Carrillo Escobar,Cerveza,4000,Santa Sofía,Ángela Paola Uribe,2025-09-06,cancelado,3,12000,600.0
+Eduardo Pineda,Whisky,90000,Pivijay,Nubia Alexandra Villamizar López,2025-09-02,cancelado,5,450000,22500.0
+Paola Rojas Caicedo,Vino tinto,60000,Piedras,Roger Juan García Franco,2025-08-28,pendiente,11,660000,33000.0
+Rigoberto Rafael Duarte,Whisky,90000,Firavitoba,Luis Orlando Herrera,2025-08-23,pendiente,12,1080000,54000.0
+Angie Chávez Pardo,Vino blanco,55000,La Victoria,Yohana Elsa Castro,2025-09-14,cancelado,19,1045000,52250.0
+Campo Carlos Giraldo Ramírez,Vino tinto,60000,Cota,Roger Juan García Franco,2025-09-22,pendiente,5,300000,15000.0
+Armando Rendón,Ron,45000,Aguada,Julio Raúl Agudelo,2025-08-06,cancelado,7,315000,15750.0
+Álvaro Juan Martínez,Cerveza,4000,Ansermanuevo,Ángela Paola Uribe,2025-07-06,cancelado,13,52000,2600.0
+Isabel Johana Alzate,Vodka,70000,Morichal,Hugo Burbano,2025-07-08,pendiente,6,420000,21000.0
+Edith María Suárez,Ron,45000,Yumbo,Alexander Felipe Martínez González,2025-08-28,cancelado,6,270000,13500.0
+Karen Gil López,Vino tinto,60000,Hobo,Ángela Paola Uribe,2025-08-15,cerrado,19,1140000,57000.0
+María Maldonado,Ginebra,65000,San Carlos,Nubia Alexandra Villamizar López,2025-07-14,pendiente,8,520000,26000.0
+Vanessa Andrea Molano Restrepo,Vino blanco,55000,Ambalema,Alexander Felipe Martínez González,2025-07-12,cerrado,18,990000,49500.0
+Carlos Alejandro Ardila,Whisky,90000,Gamarra,Roger Juan García Franco,2025-08-04,cancelado,10,900000,45000.0
+Luis James López,Vino blanco,55000,Carmen de Apicalá,Yohana Elsa Castro,2025-09-15,cerrado,19,1045000,52250.0
+Kevin Iván Castro Ospina,Vodka,70000,Puerto Nariño,Edgar Javier Gómez,2025-07-28,cancelado,16,1120000,56000.0
+Jeisson Forero Pérez,Vodka,70000,Bugalagrande,Yohana Elsa Castro,2025-08-19,cancelado,8,560000,28000.0
+Gloria Rivas,Whisky,90000,Mirití - Paraná,Edgar Javier Gómez,2025-08-22,cancelado,12,1080000,54000.0
+Andrés Burbano,Ginebra,65000,Lenguazaque,Alexander Felipe Martínez González,2025-09-17,cancelado,6,390000,19500.0
+José Acosta Gómez,Cerveza,4000,Cravo Norte,Alexander Felipe Martínez González,2025-08-19,cancelado,17,68000,3400.0
+Luz Aida Toro Padilla,Vodka,70000,Salamina,Hugo Burbano,2025-07-14,cancelado,13,910000,45500.0
+Yohana Bermúdez,Ginebra,65000,Ciénega,Hugo Burbano,2025-07-07,cerrado,3,195000,9750.0
+Cristian Jaime Ramírez,Whisky,90000,Chiriguaná,Luis Orlando Herrera,2025-09-09,cancelado,5,450000,22500.0
+Marcela Diana Cruz Andrade,Cerveza,4000,La Pintada,Edgar Javier Gómez,2025-08-12,pendiente,19,76000,3800.0
+Freddy Enrique Ramos,Ron,45000,Sahagún,Luis Orlando Herrera,2025-07-11,cerrado,8,360000,18000.0
+Piedad Caicedo,Aguardiente,25000,Agustín Codazzi,Nubia Alexandra Villamizar López,2025-07-03,pendiente,18,450000,22500.0
+Marina Barreto,Champagne,120000,Orocué,Hugo Burbano,2025-08-26,cancelado,14,1680000,84000.0
+Ana Montenegro Gómez,Whisky,90000,Cartagena de Indias,Hugo Burbano,2025-09-18,pendiente,19,1710000,85500.0
+Alberto García Ocampo,Vodka,70000,Villarrica,Ángela Paola Uribe,2025-07-25,pendiente,17,1190000,59500.0
+Martha Margarita Vásquez Mora,Cerveza,4000,Envigado,Alexander Felipe Martínez González,2025-09-17,cancelado,9,36000,1800.0
+Alexandra Bolaños Herrera,Ron,45000,La Capilla,Nubia Alexandra Villamizar López,2025-08-04,pendiente,8,360000,18000.0
+Helena Blanca Cifuentes Cantillo,Aguardiente,25000,Belén de Umbría,Julio Raúl Agudelo,2025-08-10,pendiente,14,350000,17500.0
+Lucila González,Vino tinto,60000,Corrales,Yohana Elsa Castro,2025-08-11,cerrado,14,840000,42000.0
+Camilo Andrés Rojas,Cerveza,4000,Copacabana,Roger Juan García Franco,2025-07-19,cancelado,4,16000,800.0
+Andrés Carlos Trujillo,Vodka,70000,Tabio,María Rivera Vargas,2025-08-19,cerrado,8,560000,28000.0
+María Teresa Blanco,Whisky,90000,Taminango,Hugo Burbano,2025-07-16,cerrado,16,1440000,72000.0
+Stiven Fonseca Velandia,Cerveza,4000,La Cumbre,Hugo Burbano,2025-08-08,pendiente,12,48000,2400.0
+Ana Castro,Ginebra,65000,Bosconia,Roger Juan García Franco,2025-09-14,pendiente,18,1170000,58500.0
+Juliana Gómez Caicedo,Vino tinto,60000,Fosca,Edgar Javier Gómez,2025-09-17,cancelado,6,360000,18000.0
+Luisa Liliana Hernández Ayala,Vino blanco,55000,Oiba,Yohana Elsa Castro,2025-08-21,pendiente,18,990000,49500.0
+María Garzón Mena,Whisky,90000,El Peñón,Yohana Elsa Castro,2025-08-05,pendiente,16,1440000,72000.0
+Luz Mónica Ochoa,Cerveza,4000,Boyacá,Nubia Alexandra Villamizar López,2025-07-14,cerrado,3,12000,600.0
+Juan Córdoba Vargas,Ron,45000,Pradera,Julio Raúl Agudelo,2025-08-04,cancelado,17,765000,38250.0
+Johanna Montes,Vino blanco,55000,Orito,Edgar Javier Gómez,2025-09-23,cancelado,5,275000,13750.0
+Martha Villamizar,Ron,45000,Cómbita,Yohana Elsa Castro,2025-08-19,cerrado,3,135000,6750.0
+Edgar Arturo Henao Ramírez,Aguardiente,25000,San Bernardo del Viento,Nubia Alexandra Villamizar López,2025-07-29,cerrado,10,250000,12500.0
+Ana Villamizar Murillo,Vino blanco,55000,Quebradanegra,Ángela Paola Uribe,2025-07-31,pendiente,5,275000,13750.0
+Carolina Gómez Figueroa,Ginebra,65000,San Francisco,Yohana Elsa Castro,2025-07-22,pendiente,17,1105000,55250.0
+Blanca Reyes Montes,Cerveza,4000,Tubará,María Rivera Vargas,2025-07-28,pendiente,10,40000,2000.0
+Orlando Álvaro Castro Amaya,Vodka,70000,Rondón,María Rivera Vargas,2025-07-06,pendiente,4,280000,14000.0
+Sandra Rodríguez García,Vino tinto,60000,Guadalupe,Roger Juan García Franco,2025-07-04,cancelado,17,1020000,51000.0
+Luz Josefa Camacho Sánchez,Aguardiente,25000,Curití,Luis Orlando Herrera,2025-07-12,cancelado,5,125000,6250.0
+Stella López,Ron,45000,Fredonia,Julio Raúl Agudelo,2025-08-11,cerrado,6,270000,13500.0
+Edison González Escobar,Vino blanco,55000,Gómez Plata,Edgar Javier Gómez,2025-08-27,cerrado,10,550000,27500.0
+Nidia Gómez Gaviria,Tequila,85000,Espinal,Luis Orlando Herrera,2025-08-31,pendiente,2,170000,8500.0
+Paula Hurtado,Ron,45000,Sopó,Alexander Felipe Martínez González,2025-07-05,cancelado,13,585000,29250.0
+Wendy Rojas,Champagne,120000,Guasca,María Rivera Vargas,2025-07-26,cancelado,5,600000,30000.0
+Guillermo Gutiérrez,Cerveza,4000,Calamar,Hugo Burbano,2025-09-19,cancelado,6,24000,1200.0
+Yuri Maldonado Bonilla,Ron,45000,Bituima,Yohana Elsa Castro,2025-09-01,cerrado,19,855000,42750.0
+Giovanny Luis Cardona,Vino blanco,55000,Orocué,María Rivera Vargas,2025-07-08,pendiente,2,110000,5500.0
+Gloria Alba Ríos Martínez,Vino blanco,55000,Guamal,Edgar Javier Gómez,2025-07-28,cerrado,5,275000,13750.0
+Edith Lorena Cabrera Pulido,Ron,45000,El Cocuy,Julio Raúl Agudelo,2025-08-09,pendiente,15,675000,33750.0
+Maira Palacios,Cerveza,4000,San Sebastián,Ángela Paola Uribe,2025-09-14,cancelado,2,8000,400.0
+Catalina Olga Meza,Tequila,85000,Sevilla,Roger Juan García Franco,2025-08-08,cancelado,19,1615000,80750.0
+Raúl Narváez,Vino tinto,60000,Polonuevo,Edgar Javier Gómez,2025-09-10,pendiente,8,480000,24000.0
+Ana Hoyos,Ginebra,65000,Pijao,Nubia Alexandra Villamizar López,2025-09-05,cancelado,19,1235000,61750.0
+Alejandro Luis Velásquez Méndez,Ginebra,65000,Chitagá,Ángela Paola Uribe,2025-08-28,pendiente,18,1170000,58500.0
+Harold Steven Ocampo,Cerveza,4000,Tabio,Alexander Felipe Martínez González,2025-07-06,cerrado,3,12000,600.0
+Jhoan Sergio Vergara,Tequila,85000,Salazar,Ángela Paola Uribe,2025-07-31,pendiente,2,170000,8500.0
+Laura Molina,Whisky,90000,Sativasur,Yohana Elsa Castro,2025-07-24,pendiente,17,1530000,76500.0
+José Sergio Erazo Galeano,Ron,45000,Suárez,Hugo Burbano,2025-09-19,cerrado,8,360000,18000.0
+Lina Ramírez Torres,Vino blanco,55000,Puerto Alegría,Yohana Elsa Castro,2025-09-19,cerrado,10,550000,27500.0
+Aida Ávila Barbosa,Aguardiente,25000,Buenaventura,Luis Orlando Herrera,2025-07-26,cancelado,3,75000,3750.0
+Andrea Correa,Aguardiente,25000,Belén de los Andaquíes,Julio Raúl Agudelo,2025-08-17,pendiente,10,250000,12500.0
+Carlos Germán Hernández,Whisky,90000,Saladoblanco,Ángela Paola Uribe,2025-07-13,cancelado,6,540000,27000.0
+Fabián Alberto Acosta Ríos,Aguardiente,25000,Salazar,María Rivera Vargas,2025-08-23,cerrado,9,225000,11250.0
+Alejandro Díaz,Cerveza,4000,Chinú,María Rivera Vargas,2025-09-07,pendiente,18,72000,3600.0
+Dayana Victoria Jiménez,Ginebra,65000,Neira,Edgar Javier Gómez,2025-08-31,cerrado,4,260000,13000.0
+José Correa,Cerveza,4000,Puerres,Nubia Alexandra Villamizar López,2025-09-20,cancelado,14,56000,2800.0
+Dayana Martha Garzón,Ron,45000,La Unión,Ángela Paola Uribe,2025-07-14,cerrado,12,540000,27000.0
+Andrés Carlos Guzmán,Ron,45000,Chima,Ángela Paola Uribe,2025-07-26,cancelado,18,810000,40500.0
+Henry Rubén Palacios,Whisky,90000,Campamento,Luis Orlando Herrera,2025-07-05,pendiente,10,900000,45000.0
+Nelson Montoya,Vodka,70000,Une,Roger Juan García Franco,2025-08-01,cerrado,5,350000,17500.0
+Willian Jefferson Londoño,Tequila,85000,Puebloviejo,Nubia Alexandra Villamizar López,2025-08-22,cancelado,10,850000,42500.0
+Víctor Ramos,Whisky,90000,Mistrató,Julio Raúl Agudelo,2025-07-02,cancelado,12,1080000,54000.0
+Ricardo Restrepo Barragán,Ron,45000,El Retorno,Luis Orlando Herrera,2025-08-06,pendiente,6,270000,13500.0
+Clara Yuly Martínez,Tequila,85000,San Luis de Palenque,Alexander Felipe Martínez González,2025-07-12,cancelado,12,1020000,51000.0
+Yina María Rivera,Vino blanco,55000,Chinchiná,Ángela Paola Uribe,2025-07-29,cerrado,13,715000,35750.0
+Wilfredo Silva Parra,Ginebra,65000,Villanueva,Hugo Burbano,2025-08-24,cancelado,9,585000,29250.0
+Jhon Leonardo Soto,Cerveza,4000,Paicol,Edgar Javier Gómez,2025-09-18,cancelado,19,76000,3800.0
+Carlos Agudelo,Ron,45000,Guaranda,Ángela Paola Uribe,2025-08-18,cerrado,11,495000,24750.0
+Elizabeth Leidy Salcedo Galeano,Vino blanco,55000,González,Alexander Felipe Martínez González,2025-08-27,cerrado,10,550000,27500.0
+Alfonso Rodríguez Riascos,Ginebra,65000,Zetaquira,Roger Juan García Franco,2025-08-06,cancelado,13,845000,42250.0
+Humberto Misael Gómez,Aguardiente,25000,Santo Domingo,Julio Raúl Agudelo,2025-08-16,pendiente,16,400000,20000.0
+José Jiménez Caballero,Whisky,90000,Ariguaní,Luis Orlando Herrera,2025-07-21,cancelado,5,450000,22500.0
+Guillermo Ayala Gómez,Vino blanco,55000,Santo Domingo,Alexander Felipe Martínez González,2025-07-16,cerrado,3,165000,8250.0
+Cristian Carlos Carrillo Posada,Vino tinto,60000,Tarapacá,Ángela Paola Uribe,2025-08-05,cancelado,15,900000,45000.0
+Laura Stella Lozano,Vino blanco,55000,Une,Luis Orlando Herrera,2025-07-09,cancelado,4,220000,11000.0
+Mauricio Carlos Hernández,Ginebra,65000,Íquira,Edgar Javier Gómez,2025-07-16,cancelado,6,390000,19500.0
+Anderson Cifuentes,Ginebra,65000,Toro,Edgar Javier Gómez,2025-08-26,pendiente,11,715000,35750.0
+Yamile Reyes,Whisky,90000,Guatapé,Alexander Felipe Martínez González,2025-09-06,cancelado,14,1260000,63000.0
+Nicolás Arango Ramos,Tequila,85000,Puerto Santander,Luis Orlando Herrera,2025-07-10,cerrado,12,1020000,51000.0
+Sofía Katerine Guerra Bernal,Cerveza,4000,San Juanito,Luis Orlando Herrera,2025-09-03,pendiente,18,72000,3600.0
+Jesús Eduardo Tamayo,Whisky,90000,Restrepo,Luis Orlando Herrera,2025-07-28,cerrado,17,1530000,76500.0
+Robinson Eduardo García Cárdenas,Vino tinto,60000,Girardot,Yohana Elsa Castro,2025-07-13,cancelado,9,540000,27000.0
+Rocío Muñoz Correa,Vino tinto,60000,Santa Fé de Antioquia,Julio Raúl Agudelo,2025-07-30,cancelado,11,660000,33000.0
+Mónica Paola Navarro Arévalo,Champagne,120000,Chimichagua,Alexander Felipe Martínez González,2025-08-26,pendiente,8,960000,48000.0
+Lilia Andrea Vargas Peña,Vodka,70000,Guamal,Hugo Burbano,2025-07-29,cerrado,8,560000,28000.0
+Milena Alicia Quintero Toro,Vino blanco,55000,Cachipay,Yohana Elsa Castro,2025-08-24,cancelado,12,660000,33000.0
+Manuel Tamayo Acevedo,Ginebra,65000,Cumbal,Nubia Alexandra Villamizar López,2025-08-28,cancelado,9,585000,29250.0
+Luis Alexander Torres Acevedo,Aguardiente,25000,Río Viejo,Ángela Paola Uribe,2025-08-28,cerrado,6,150000,7500.0
+Jhon Julio Romero Orozco,Vino tinto,60000,Puerto Boyacá,Hugo Burbano,2025-07-12,pendiente,3,180000,9000.0
+Catalina Amparo González,Tequila,85000,Santa María,Roger Juan García Franco,2025-08-09,cancelado,12,1020000,51000.0
+Claudia León Ortega,Ron,45000,Giraldo,Ángela Paola Uribe,2025-07-27,pendiente,12,540000,27000.0
+María Delgado,Vodka,70000,Caldas,Nubia Alexandra Villamizar López,2025-07-12,cerrado,2,140000,7000.0
+Milena Osorio,Vino blanco,55000,Marmato,Alexander Felipe Martínez González,2025-09-15,cancelado,7,385000,19250.0
+Víctor Manuel Moreno,Tequila,85000,Cumbal,Yohana Elsa Castro,2025-08-30,cancelado,6,510000,25500.0
+Nelson Valencia,Champagne,120000,Cáceres,Julio Raúl Agudelo,2025-07-04,pendiente,12,1440000,72000.0
+Gerardo Alfonso Bernal Burgos,Ginebra,65000,Monterrey,Nubia Alexandra Villamizar López,2025-09-11,cerrado,14,910000,45500.0
+María Liseth Mantilla Orjuela,Vodka,70000,Sabaneta,Ángela Paola Uribe,2025-07-10,pendiente,16,1120000,56000.0
+Ricardo Dario Romero León,Ron,45000,Donmatías,Alexander Felipe Martínez González,2025-07-27,cerrado,19,855000,42750.0
+Jaime Quintero Castrillón,Ginebra,65000,Argelia,Edgar Javier Gómez,2025-09-03,pendiente,17,1105000,55250.0
+Mauricio Ruiz,Vino blanco,55000,Pinillos,Alexander Felipe Martínez González,2025-08-08,cerrado,6,330000,16500.0
+Yeison Henry Vega,Whisky,90000,Pana Pana,Yohana Elsa Castro,2025-09-05,pendiente,18,1620000,81000.0
+Martha Díaz,Vodka,70000,Caloto,Luis Orlando Herrera,2025-08-18,pendiente,3,210000,10500.0
+Gustavo Hernández,Vino tinto,60000,Sabanalarga,Ángela Paola Uribe,2025-07-03,cancelado,13,780000,39000.0
+Luz Viviana Torres Martínez,Ron,45000,El Tambo,Edgar Javier Gómez,2025-07-13,pendiente,4,180000,9000.0
+James David Montoya,Aguardiente,25000,San Miguel,Yohana Elsa Castro,2025-07-26,cancelado,18,450000,22500.0
+Inés Deisy Toro Suárez,Vino blanco,55000,San Lorenzo,Yohana Elsa Castro,2025-07-23,cerrado,3,165000,8250.0
+Rocío Erika Contreras Gómez,Aguardiente,25000,Morroa,Yohana Elsa Castro,2025-09-22,pendiente,6,150000,7500.0
+Óscar Salgado Torres,Ginebra,65000,Guapotá,Nubia Alexandra Villamizar López,2025-09-17,pendiente,2,130000,6500.0
+Milena Piedad Sierra,Vino blanco,55000,La Primavera,Ángela Paola Uribe,2025-09-13,cerrado,19,1045000,52250.0
+Magdalena Sierra,Aguardiente,25000,Morichal,Yohana Elsa Castro,2025-08-18,cancelado,7,175000,8750.0
+Enrique Carlos Muñoz,Vino blanco,55000,Puerto Rico,Luis Orlando Herrera,2025-08-08,cerrado,8,440000,22000.0
+Rafael Rojas Ospina,Vodka,70000,Cogua,Nubia Alexandra Villamizar López,2025-07-27,cancelado,18,1260000,63000.0
+Marco Palacios Arango,Aguardiente,25000,Vélez,Ángela Paola Uribe,2025-08-03,cerrado,13,325000,16250.0
+María Tania Cortés Mendoza,Whisky,90000,Aguadas,Ángela Paola Uribe,2025-09-16,pendiente,17,1530000,76500.0
+Gloria Karen Sánchez,Whisky,90000,Guarne,Julio Raúl Agudelo,2025-08-07,cancelado,6,540000,27000.0
+Camilo Ernesto Salgado,Vodka,70000,Ábrego,Luis Orlando Herrera,2025-09-11,cancelado,8,560000,28000.0
+Eduardo Alfonso Pérez,Ron,45000,San Antonio del Tequendama,Julio Raúl Agudelo,2025-07-24,cancelado,2,90000,4500.0
+Alberto Gaitán Leal,Whisky,90000,Hatonuevo,María Rivera Vargas,2025-07-06,cancelado,6,540000,27000.0
+Amparo Wendy Suárez Tovar,Ron,45000,San José,Ángela Paola Uribe,2025-09-16,pendiente,4,180000,9000.0
+Antonio Antonio Mosquera,Vino blanco,55000,Peñol,Yohana Elsa Castro,2025-07-23,pendiente,9,495000,24750.0
+Ariel Miguel Gutiérrez,Ginebra,65000,Barbosa,Edgar Javier Gómez,2025-08-04,cancelado,13,845000,42250.0
+Sandra Ramírez Guzmán,Vodka,70000,Santa Bárbara,Edgar Javier Gómez,2025-07-22,cancelado,19,1330000,66500.0
+Betty Yéssica Sánchez Monroy,Ginebra,65000,Mongua,María Rivera Vargas,2025-09-22,cerrado,15,975000,48750.0
+Óscar David Duque Valencia,Champagne,120000,San Jacinto,Roger Juan García Franco,2025-08-09,cerrado,11,1320000,66000.0
+Mary Andrea Toro Rodríguez,Vino blanco,55000,Aranzazu,Alexander Felipe Martínez González,2025-09-08,cerrado,3,165000,8250.0
+Rafael Camilo Correa,Champagne,120000,Olaya,Roger Juan García Franco,2025-08-15,cerrado,19,2280000,114000.0
+Juan Acosta Gómez,Vino blanco,55000,San José de Pare,María Rivera Vargas,2025-08-21,pendiente,2,110000,5500.0
+Carlos Duarte Bohórquez,Champagne,120000,Calarcá,Roger Juan García Franco,2025-09-15,cerrado,8,960000,48000.0
+Sebastián Hernández Sepúlveda,Vino blanco,55000,Caparrapí,Ángela Paola Uribe,2025-08-23,pendiente,19,1045000,52250.0
+Lilia Pérez,Vino tinto,60000,Colosó,Ángela Paola Uribe,2025-07-11,pendiente,19,1140000,57000.0
+David Fabio Núñez,Cerveza,4000,Marsella,Julio Raúl Agudelo,2025-07-24,pendiente,6,24000,1200.0
+María María Meza Pedraza,Aguardiente,25000,Barichara,Julio Raúl Agudelo,2025-08-25,pendiente,2,50000,2500.0
+Margarita Fernanda Marín Jiménez,Tequila,85000,Chimichagua,Roger Juan García Franco,2025-09-18,cancelado,9,765000,38250.0
+Alexis Álvarez,Vino tinto,60000,El Dorado,Nubia Alexandra Villamizar López,2025-09-16,cerrado,10,600000,30000.0
+Luis Héctor Jaramillo,Champagne,120000,Cisneros,Alexander Felipe Martínez González,2025-07-02,pendiente,16,1920000,96000.0
+Magaly Cardona,Vino tinto,60000,Tibaná,Roger Juan García Franco,2025-09-23,pendiente,10,600000,30000.0
+Melissa Eliana Álvarez,Vino blanco,55000,Patía,María Rivera Vargas,2025-08-02,cerrado,9,495000,24750.0
+Daniel Pérez Díaz,Cerveza,4000,Viracachá,Edgar Javier Gómez,2025-07-01,cerrado,3,12000,600.0
+Segundo Alexander Ariza García,Aguardiente,25000,La Victoria,Ángela Paola Uribe,2025-09-12,pendiente,17,425000,21250.0
+Adriana Martha Castillo Navarro,Champagne,120000,Córdoba,Nubia Alexandra Villamizar López,2025-08-19,pendiente,7,840000,42000.0
+Óscar Cruz Prieto,Cerveza,4000,Suárez,Edgar Javier Gómez,2025-08-16,pendiente,12,48000,2400.0
+David Hernando Rodríguez Angulo,Ron,45000,La Unión,Yohana Elsa Castro,2025-08-11,cancelado,10,450000,22500.0
+Consuelo Kelly Aguirre,Ginebra,65000,Soatá,Yohana Elsa Castro,2025-07-13,cerrado,4,260000,13000.0
+Hugo César Paz,Whisky,90000,Rionegro,Nubia Alexandra Villamizar López,2025-08-26,pendiente,8,720000,36000.0
+Rosalba Lorena Vásquez Ospino,Tequila,85000,El Playón,Julio Raúl Agudelo,2025-07-09,cerrado,5,425000,21250.0
+Saúl Alexander Meza Velásquez,Cerveza,4000,San Andrés,Edgar Javier Gómez,2025-08-15,cancelado,16,64000,3200.0
+Fernando Miguel Navarro,Ginebra,65000,Busbanzá,Ángela Paola Uribe,2025-07-15,pendiente,7,455000,22750.0
+Paula Johana Morales Valencia,Ginebra,65000,Belén de los Andaquíes,Nubia Alexandra Villamizar López,2025-08-28,cerrado,10,650000,32500.0
+Salvador Luis Barrios,Ginebra,65000,Río de Oro,Julio Raúl Agudelo,2025-07-03,cerrado,4,260000,13000.0
+Antonio Enrique Sánchez,Tequila,85000,Buenos Aires,Julio Raúl Agudelo,2025-07-05,cancelado,18,1530000,76500.0
+Sofía Quiroga,Aguardiente,25000,Betania,Yohana Elsa Castro,2025-08-29,pendiente,13,325000,16250.0
+Nury Gutiérrez Quintero,Vino blanco,55000,Agua de Dios,Ángela Paola Uribe,2025-07-15,pendiente,16,880000,44000.0
+Paola Amparo Martínez Perea,Aguardiente,25000,Marquetalia,Julio Raúl Agudelo,2025-07-07,cancelado,2,50000,2500.0
+Blanca Mesa Díaz,Aguardiente,25000,Villeta,Edgar Javier Gómez,2025-08-31,cerrado,7,175000,8750.0
+Astrid Rosero,Champagne,120000,Contadero,Ángela Paola Uribe,2025-08-07,pendiente,3,360000,18000.0
+Astrid Ávila Martínez,Vino tinto,60000,Chiriguaná,María Rivera Vargas,2025-09-15,pendiente,2,120000,6000.0
+Gabriel Vargas,Cerveza,4000,San Pedro,Yohana Elsa Castro,2025-07-14,cerrado,14,56000,2800.0
+Lina Julia Pérez,Aguardiente,25000,Guatapé,Yohana Elsa Castro,2025-08-01,cerrado,5,125000,6250.0
+Augusto Jhon Riascos,Cerveza,4000,San Andrés,Yohana Elsa Castro,2025-07-03,cancelado,17,68000,3400.0
+René Rodríguez Álvarez,Vino tinto,60000,Sativanorte,Roger Juan García Franco,2025-08-26,pendiente,2,120000,6000.0
+Patricia Yazmín Parra,Ron,45000,Santa Helena del Opón,Roger Juan García Franco,2025-07-25,cancelado,9,405000,20250.0
+Javier Carlos Gómez,Vino tinto,60000,La Cumbre,Alexander Felipe Martínez González,2025-08-07,cerrado,3,180000,9000.0
+Yasmín Esther Benítez,Aguardiente,25000,Nuevo Colón,Edgar Javier Gómez,2025-07-02,cancelado,3,75000,3750.0
+Laura Jiménez Moreno,Tequila,85000,Contratación,Roger Juan García Franco,2025-08-12,cancelado,14,1190000,59500.0
+Valentina Ramírez,Whisky,90000,Charalá,Nubia Alexandra Villamizar López,2025-09-18,cancelado,7,630000,31500.0
+Alejandro Mauricio Duque Hernández,Ron,45000,La Unión,Julio Raúl Agudelo,2025-09-12,cancelado,3,135000,6750.0
+José Rodríguez Mora,Vino blanco,55000,El Piñón,Julio Raúl Agudelo,2025-09-13,cancelado,6,330000,16500.0
+Miguel Gustavo Gómez,Champagne,120000,Jamundí,Hugo Burbano,2025-07-23,cancelado,18,2160000,108000.0
+David Eugenio Quintero,Tequila,85000,Villanueva,Julio Raúl Agudelo,2025-07-28,pendiente,3,255000,12750.0
+Esperanza González,Vino blanco,55000,Tibacuy,Luis Orlando Herrera,2025-09-17,cerrado,9,495000,24750.0
+Sebastián Pedro Chávez,Champagne,120000,Briceño,Edgar Javier Gómez,2025-07-29,cerrado,7,840000,42000.0
+Magda Rojas Delgado,Aguardiente,25000,Fuente de Oro,Ángela Paola Uribe,2025-07-17,cancelado,19,475000,23750.0
+Jesús Diego Ochoa Perdomo,Vodka,70000,Aipe,Edgar Javier Gómez,2025-09-14,cancelado,4,280000,14000.0
+Danilo Martínez Rueda,Champagne,120000,Ambalema,Edgar Javier Gómez,2025-09-14,cancelado,4,480000,24000.0
+Carlos Mauricio Niño Velasco,Ron,45000,Ayapel,Edgar Javier Gómez,2025-07-17,pendiente,10,450000,22500.0
+José Manuel Hoyos Rodríguez,Ron,45000,La Virginia,Julio Raúl Agudelo,2025-09-09,cerrado,16,720000,36000.0
+Rosa Vargas,Tequila,85000,Gramalote,Nubia Alexandra Villamizar López,2025-09-03,pendiente,15,1275000,63750.0
+Carlos Ramírez,Ron,45000,El Guamo,María Rivera Vargas,2025-09-21,cerrado,12,540000,27000.0
+Ximena Nubia Cano,Vino tinto,60000,Abejorral,Ángela Paola Uribe,2025-07-01,cerrado,9,540000,27000.0
+Natalia Martínez,Vino blanco,55000,Guatapé,Ángela Paola Uribe,2025-07-29,cerrado,7,385000,19250.0
+Edgar Hernández,Whisky,90000,Granada,Edgar Javier Gómez,2025-08-29,pendiente,11,990000,49500.0
+Augusto Víctor Marín Vélez,Vodka,70000,Olaya Herrera,Luis Orlando Herrera,2025-08-15,pendiente,15,1050000,52500.0
+Ángel Tamayo Pineda,Tequila,85000,Yumbo,Nubia Alexandra Villamizar López,2025-08-08,pendiente,10,850000,42500.0
+Sindy Amaya,Cerveza,4000,Hatillo de Loba,Roger Juan García Franco,2025-07-22,pendiente,11,44000,2200.0
+Carlos Díaz Molina,Aguardiente,25000,Puerto Carreño,María Rivera Vargas,2025-08-06,cerrado,2,50000,2500.0
+Jonathan Torres,Cerveza,4000,Funes,Nubia Alexandra Villamizar López,2025-07-20,cerrado,6,24000,1200.0
+Willian Domingo Álvarez,Tequila,85000,San Miguel de Sema,Luis Orlando Herrera,2025-07-19,cerrado,13,1105000,55250.0
+Leidy Ligia Cáceres,Vodka,70000,Barrancominas,María Rivera Vargas,2025-07-29,pendiente,10,700000,35000.0
+Luis Acevedo,Whisky,90000,San Antonio del Tequendama,Hugo Burbano,2025-07-29,pendiente,2,180000,9000.0
+Ernesto Henao,Aguardiente,25000,Líbano,Edgar Javier Gómez,2025-09-22,pendiente,5,125000,6250.0
+Lorena Nohora Rodríguez,Vodka,70000,Barranquilla,Hugo Burbano,2025-08-17,cerrado,11,770000,38500.0
+María Eugenia Narváez,Ron,45000,Condoto,Yohana Elsa Castro,2025-08-04,cancelado,9,405000,20250.0
+Verónica Angulo Ruiz,Ginebra,65000,Candelaria,Roger Juan García Franco,2025-08-25,cancelado,15,975000,48750.0
+Rafael Carlos Angarita Castro,Vino tinto,60000,Granada,Alexander Felipe Martínez González,2025-08-09,cancelado,6,360000,18000.0
+María Quintero,Vino blanco,55000,Simacota,María Rivera Vargas,2025-07-18,cerrado,7,385000,19250.0
+Maribel Parra Zambrano,Ginebra,65000,Coveñas,Yohana Elsa Castro,2025-09-10,cerrado,2,130000,6500.0
+Julieth Salcedo Morales,Vino tinto,60000,Nechí,Nubia Alexandra Villamizar López,2025-08-20,cancelado,4,240000,12000.0
+Javier Perdomo Suárez,Tequila,85000,Fredonia,Roger Juan García Franco,2025-07-12,pendiente,9,765000,38250.0
+David Herrera,Whisky,90000,Mosquera,María Rivera Vargas,2025-07-25,cerrado,14,1260000,63000.0
+Anderson Alberto Caicedo,Aguardiente,25000,Hato,Yohana Elsa Castro,2025-08-19,cancelado,5,125000,6250.0
+César Alexander Guzmán,Ginebra,65000,La Cumbre,Edgar Javier Gómez,2025-07-14,cancelado,10,650000,32500.0
+Cristian José Velasco Ortiz,Champagne,120000,San Antonio,Edgar Javier Gómez,2025-08-19,cerrado,8,960000,48000.0
+Eduardo Cantillo Cruz,Whisky,90000,Málaga,Luis Orlando Herrera,2025-09-19,cerrado,15,1350000,67500.0
+Mariana María Cruz,Ginebra,65000,Santa María,Ángela Paola Uribe,2025-07-07,cerrado,5,325000,16250.0
+Faber Samir Castillo,Ginebra,65000,Barrancominas,Luis Orlando Herrera,2025-07-01,pendiente,10,650000,32500.0
+Clemencia Ester Muñoz,Vino blanco,55000,Cogua,Nubia Alexandra Villamizar López,2025-09-23,cerrado,12,660000,33000.0
+María Sánchez,Tequila,85000,Ebéjico,Edgar Javier Gómez,2025-07-29,cancelado,13,1105000,55250.0
+Ramón Jesús Londoño,Tequila,85000,Amalfi,Roger Juan García Franco,2025-08-21,cancelado,3,255000,12750.0
+Lorenzo Pérez López,Cerveza,4000,Toro,Nubia Alexandra Villamizar López,2025-08-04,pendiente,15,60000,3000.0
+Olga Pérez Romero,Whisky,90000,La Guadalupe,María Rivera Vargas,2025-07-04,cancelado,19,1710000,85500.0
+Luz Salgado,Whisky,90000,Ciénaga,Hugo Burbano,2025-07-14,pendiente,9,810000,40500.0
+Jesús Ortega,Champagne,120000,Carmen del Darién,Yohana Elsa Castro,2025-09-14,cerrado,7,840000,42000.0
+Brayan Juan Obando,Cerveza,4000,Arroyohondo,Alexander Felipe Martínez González,2025-09-04,cerrado,15,60000,3000.0
+José Juan Reyes,Vodka,70000,Tasco,Julio Raúl Agudelo,2025-07-06,cancelado,9,630000,31500.0
+Luis Cárdenas Mendoza,Ginebra,65000,Marsella,Julio Raúl Agudelo,2025-09-18,cerrado,3,195000,9750.0
+Jesús Mosquera,Whisky,90000,Líbano,Ángela Paola Uribe,2025-07-16,cerrado,17,1530000,76500.0
+Rafael Ramos,Tequila,85000,Arauquita,Julio Raúl Agudelo,2025-08-14,pendiente,10,850000,42500.0
+Junior Arias,Vino blanco,55000,Pana Pana,María Rivera Vargas,2025-08-16,cancelado,6,330000,16500.0
+Patricia Sandra Romero,Aguardiente,25000,Montecristo,Ángela Paola Uribe,2025-07-30,cerrado,6,150000,7500.0
+Jesús Vanegas Angulo,Ron,45000,Guatapé,Luis Orlando Herrera,2025-09-19,cerrado,19,855000,42750.0
+Amparo Carmen Muñoz Gallego,Tequila,85000,Cravo Norte,Nubia Alexandra Villamizar López,2025-09-03,pendiente,18,1530000,76500.0
+Eduardo Carlos Torres,Ron,45000,Totoró,Edgar Javier Gómez,2025-08-17,pendiente,8,360000,18000.0
+Luz Ariza Tovar,Whisky,90000,Susa,Nubia Alexandra Villamizar López,2025-08-30,cerrado,13,1170000,58500.0
+Luz García Franco,Whisky,90000,Contratación,Julio Raúl Agudelo,2025-08-27,pendiente,6,540000,27000.0
+Carlos Alejandro Lozano García,Ginebra,65000,Guayabetal,Hugo Burbano,2025-08-06,cancelado,13,845000,42250.0
+Alexander Luis Gil,Cerveza,4000,San Alberto,Hugo Burbano,2025-08-31,cancelado,12,48000,2400.0
+María Castro Rodríguez,Ron,45000,Versalles,Roger Juan García Franco,2025-07-18,pendiente,6,270000,13500.0
+María Alarcón,Ron,45000,Ataco,María Rivera Vargas,2025-07-23,cancelado,5,225000,11250.0
+Libia Ligia Velandia Gómez,Aguardiente,25000,Molagavita,Yohana Elsa Castro,2025-08-08,cancelado,5,125000,6250.0
+Nelly Rincón Correa,Vino blanco,55000,Palestina,Julio Raúl Agudelo,2025-09-07,cerrado,9,495000,24750.0
+Ana Sandra Rodríguez Camacho,Cerveza,4000,Yumbo,Alexander Felipe Martínez González,2025-09-13,pendiente,5,20000,1000.0
+Lucy Pérez Vargas,Aguardiente,25000,Sopó,Edgar Javier Gómez,2025-07-02,cerrado,3,75000,3750.0
+Marina Figueroa,Vodka,70000,Mosquera,Edgar Javier Gómez,2025-08-24,cerrado,4,280000,14000.0
+Luis José Restrepo Sierra,Aguardiente,25000,Garagoa,Edgar Javier Gómez,2025-09-12,cancelado,17,425000,21250.0
+Alberto Gamboa,Vino blanco,55000,La Unión,Ángela Paola Uribe,2025-07-12,cancelado,7,385000,19250.0
+Germán Jaramillo Cabrera,Vino tinto,60000,Bochalema,Roger Juan García Franco,2025-08-28,pendiente,5,300000,15000.0
+José Martínez,Ginebra,65000,Melgar,Alexander Felipe Martínez González,2025-08-28,cancelado,4,260000,13000.0
+María Ortiz Betancur,Champagne,120000,Cimitarra,Roger Juan García Franco,2025-08-23,cerrado,13,1560000,78000.0
+Diana Eliana García Suárez,Champagne,120000,Nueva Granada,Luis Orlando Herrera,2025-07-24,cancelado,17,2040000,102000.0
+Olga Diana Castillo Giraldo,Vino blanco,55000,Sotará Paispamba,María Rivera Vargas,2025-08-13,cerrado,12,660000,33000.0
+Mercedes Dina Díaz Anaya,Vino blanco,55000,Puerto Wilches,Luis Orlando Herrera,2025-07-12,pendiente,2,110000,5500.0
+Beatriz Sarmiento Sandoval,Aguardiente,25000,Santo Tomás,Edgar Javier Gómez,2025-09-16,cancelado,9,225000,11250.0
+Jimmy Humberto Rodríguez Mora,Whisky,90000,Riosucio,Luis Orlando Herrera,2025-07-13,pendiente,3,270000,13500.0
+William Vergara Sánchez,Champagne,120000,Anzá,Hugo Burbano,2025-08-02,pendiente,4,480000,24000.0
+Eduardo Bernal,Aguardiente,25000,Santa Isabel,Julio Raúl Agudelo,2025-08-13,pendiente,17,425000,21250.0
+José Duque Álvarez,Vino blanco,55000,San José de Miranda,Nubia Alexandra Villamizar López,2025-08-04,cerrado,17,935000,46750.0
+Johanna Marcela Ortiz,Cerveza,4000,Puerto Leguízamo,Julio Raúl Agudelo,2025-08-16,pendiente,3,12000,600.0
+Marcela Katherin Mejía Peña,Cerveza,4000,El Carmen de Bolívar,Yohana Elsa Castro,2025-07-08,cancelado,4,16000,800.0
+Segundo Sierra Muñoz,Champagne,120000,Natagaima,Yohana Elsa Castro,2025-07-16,cerrado,11,1320000,66000.0
+Germán Ceballos Ortega,Aguardiente,25000,Guatapé,Nubia Alexandra Villamizar López,2025-07-29,pendiente,10,250000,12500.0
+Sofía Leidy Pérez Arteaga,Vino tinto,60000,Copacabana,Edgar Javier Gómez,2025-09-19,cancelado,4,240000,12000.0
+Eduardo Montoya,Vino blanco,55000,Usiacurí,Yohana Elsa Castro,2025-09-12,pendiente,3,165000,8250.0
+Beatriz Miranda Fernández,Vino tinto,60000,Altamira,Luis Orlando Herrera,2025-07-16,cerrado,10,600000,30000.0
+Alfonso Angulo Rodríguez,Ron,45000,Pedraza,Edgar Javier Gómez,2025-08-28,cerrado,14,630000,31500.0
+Andrea Restrepo,Cerveza,4000,Manatí,Roger Juan García Franco,2025-09-11,cancelado,13,52000,2600.0
+Jeferson Jorge Padilla Rojas,Vino blanco,55000,Córdoba,Ángela Paola Uribe,2025-07-07,cerrado,9,495000,24750.0
+Rita Orozco,Champagne,120000,Tocaima,Roger Juan García Franco,2025-09-04,cancelado,14,1680000,84000.0
+Cecilia Sandra Melo,Champagne,120000,Puerto Rico,Alexander Felipe Martínez González,2025-07-03,cerrado,7,840000,42000.0
+Rosa Sofía Caicedo,Ron,45000,Duitama,Alexander Felipe Martínez González,2025-07-12,cancelado,13,585000,29250.0
+Esteban Montes Orjuela,Champagne,120000,Curití,Alexander Felipe Martínez González,2025-08-28,cancelado,4,480000,24000.0
+Leonardo Fernando Cardona Morales,Vodka,70000,Rivera,Roger Juan García Franco,2025-07-18,cerrado,11,770000,38500.0
+Martha Carmen Peña Hernández,Ron,45000,Campohermoso,Nubia Alexandra Villamizar López,2025-07-20,cancelado,15,675000,33750.0
+Raúl Samuel Álvarez Mora,Vino blanco,55000,Fonseca,Luis Orlando Herrera,2025-07-19,cerrado,12,660000,33000.0
+Alexander González Tamayo,Aguardiente,25000,La Esperanza,Ángela Paola Uribe,2025-08-18,cerrado,15,375000,18750.0
+José Mauricio Pérez Bejarano,Vodka,70000,Hato,Alexander Felipe Martínez González,2025-07-21,cancelado,18,1260000,63000.0
+Mery Elena Tamayo,Vino tinto,60000,Puerto Colombia,Ángela Paola Uribe,2025-07-09,cerrado,7,420000,21000.0
+Jairo Córdoba Zapata,Vino blanco,55000,Caramanta,Nubia Alexandra Villamizar López,2025-07-30,pendiente,13,715000,35750.0
+Sandra Mora Mejía,Ron,45000,Lourdes,Ángela Paola Uribe,2025-07-19,cerrado,9,405000,20250.0
+Diana Edna Salamanca Vásquez,Tequila,85000,Nocaima,Hugo Burbano,2025-09-18,pendiente,13,1105000,55250.0
+David García,Ginebra,65000,Roncesvalles,Yohana Elsa Castro,2025-07-02,pendiente,3,195000,9750.0
+Elena Escobar,Ginebra,65000,Macaravita,Hugo Burbano,2025-08-08,pendiente,16,1040000,52000.0
+Lucía Uribe,Cerveza,4000,Jamundí,María Rivera Vargas,2025-07-21,cancelado,19,76000,3800.0
+Rosalba Guerrero,Aguardiente,25000,Chía,Hugo Burbano,2025-07-26,cancelado,10,250000,12500.0
+Julián Víctor Rivera,Vino blanco,55000,El Zulia,Hugo Burbano,2025-07-19,cancelado,6,330000,16500.0
+Carlos Mario García Mora,Cerveza,4000,Pasto,Hugo Burbano,2025-09-08,cancelado,15,60000,3000.0
+José López Trujillo,Whisky,90000,Repelón,Edgar Javier Gómez,2025-07-16,cerrado,2,180000,9000.0
+Marlene Ospina Pérez,Champagne,120000,Puerres,Hugo Burbano,2025-07-17,cerrado,9,1080000,54000.0
+Enrique Víctor Hurtado Castaño,Whisky,90000,Herveo,Julio Raúl Agudelo,2025-08-04,pendiente,7,630000,31500.0
+Luz Luz Lozano Ramírez,Champagne,120000,Nobsa,Julio Raúl Agudelo,2025-08-17,cerrado,17,2040000,102000.0
+Yeferson Andrés Reyes,Vodka,70000,Dosquebradas,Ángela Paola Uribe,2025-09-09,cancelado,17,1190000,59500.0
+Cristian Luis Torres García,Tequila,85000,Bucarasica,Ángela Paola Uribe,2025-09-12,cerrado,14,1190000,59500.0
+Angie Barbosa,Ginebra,65000,Páramo,Yohana Elsa Castro,2025-08-09,cancelado,17,1105000,55250.0
+Ángel Juan Bravo,Vodka,70000,Momil,Luis Orlando Herrera,2025-09-21,cancelado,11,770000,38500.0
+Carmen Ana Niño,Cerveza,4000,San Cristóbal,Julio Raúl Agudelo,2025-09-02,pendiente,16,64000,3200.0
+Manuel Vélez Jiménez,Whisky,90000,Arboletes,María Rivera Vargas,2025-07-04,cancelado,9,810000,40500.0
+Esther García Hernández,Aguardiente,25000,Río Iró,Ángela Paola Uribe,2025-07-08,pendiente,3,75000,3750.0
+Claudia Vilma Bravo Caicedo,Champagne,120000,Galapa,Julio Raúl Agudelo,2025-09-19,cancelado,17,2040000,102000.0
+Cecilia Rodríguez Ceballos,Vino blanco,55000,Chitagá,Hugo Burbano,2025-09-08,cancelado,2,110000,5500.0
+Carmen Vega Caicedo,Whisky,90000,Agrado,Edgar Javier Gómez,2025-09-13,cancelado,19,1710000,85500.0
+Andrés Garzón Arboleda,Vino tinto,60000,La Macarena,Nubia Alexandra Villamizar López,2025-09-20,cancelado,12,720000,36000.0
+Nelly Torres,Ginebra,65000,Ariguaní,Hugo Burbano,2025-08-01,pendiente,13,845000,42250.0
+Enrique Rodríguez,Vino blanco,55000,Buenavista,Edgar Javier Gómez,2025-08-02,cancelado,9,495000,24750.0
+Ana Vásquez,Aguardiente,25000,El Copey,Edgar Javier Gómez,2025-09-12,pendiente,4,100000,5000.0
+Eder Cruz,Cerveza,4000,Villamaría,Julio Raúl Agudelo,2025-08-11,cerrado,5,20000,1000.0
+Nelson Óscar Mejía,Tequila,85000,San Vicente del Caguán,Edgar Javier Gómez,2025-07-01,pendiente,17,1445000,72250.0
+Mario Roberto Castañeda,Whisky,90000,San Martín de Loba,Luis Orlando Herrera,2025-07-27,cerrado,9,810000,40500.0
+Jessica Martha León,Whisky,90000,Hatonuevo,Yohana Elsa Castro,2025-08-16,pendiente,9,810000,40500.0
+Carlos Jesús Bastidas Márquez,Aguardiente,25000,Bugalagrande,María Rivera Vargas,2025-07-09,pendiente,11,275000,13750.0
+Andrea Rosa Padilla Triana,Vodka,70000,Tello,Nubia Alexandra Villamizar López,2025-09-09,cerrado,2,140000,7000.0
+David Alberto Salazar García,Aguardiente,25000,Puerto Lleras,Luis Orlando Herrera,2025-09-09,pendiente,19,475000,23750.0
+Manuel Silva Garcés,Vodka,70000,Mitú,María Rivera Vargas,2025-09-13,cerrado,19,1330000,66500.0
+César Dario Díaz,Ron,45000,El Dorado,María Rivera Vargas,2025-07-06,pendiente,6,270000,13500.0
+William García Parada,Ron,45000,Toca,Hugo Burbano,2025-08-27,pendiente,18,810000,40500.0
+Sindy Anaya,Vino tinto,60000,La Florida,Hugo Burbano,2025-09-11,cancelado,15,900000,45000.0
+Luz Castillo Rojas,Ron,45000,Padilla,María Rivera Vargas,2025-07-05,cancelado,10,450000,22500.0
+Diego Rojas,Cerveza,4000,Chipatá,Hugo Burbano,2025-07-18,cerrado,9,36000,1800.0
+Cecilia Hernández,Ginebra,65000,Otanche,Luis Orlando Herrera,2025-09-07,cancelado,15,975000,48750.0
+Carolina Posada,Cerveza,4000,Santander de Quilichao,Luis Orlando Herrera,2025-08-29,cerrado,19,76000,3800.0
+Marina Arango Montes,Tequila,85000,Río Iró,Nubia Alexandra Villamizar López,2025-09-08,cancelado,16,1360000,68000.0
+Yenny Rosa Portilla,Vino blanco,55000,El Dorado,María Rivera Vargas,2025-07-27,cancelado,5,275000,13750.0
+Omar León,Vino blanco,55000,Tuchín,Ángela Paola Uribe,2025-08-15,pendiente,11,605000,30250.0
+Janeth García Amaya,Champagne,120000,Macaravita,María Rivera Vargas,2025-09-12,cancelado,17,2040000,102000.0
+Betty María Castro,Vino tinto,60000,Turbaná,Luis Orlando Herrera,2025-09-23,cerrado,13,780000,39000.0
+Danilo Cortés Serna,Ron,45000,Chachagüí,María Rivera Vargas,2025-08-19,cerrado,19,855000,42750.0
+Aida Amparo Castañeda,Vino blanco,55000,San Carlos,Edgar Javier Gómez,2025-07-10,pendiente,5,275000,13750.0
+Henry Torres Morales,Ron,45000,Pital,María Rivera Vargas,2025-09-03,pendiente,18,810000,40500.0
+Sandra Luz Vargas García,Vino blanco,55000,San José de la Montaña,María Rivera Vargas,2025-08-29,cerrado,4,220000,11000.0
+Juan Cifuentes Gutiérrez,Tequila,85000,Soplaviento,Luis Orlando Herrera,2025-09-15,cancelado,8,680000,34000.0
+Abelardo Alexander García,Aguardiente,25000,Argelia,Edgar Javier Gómez,2025-07-30,cerrado,17,425000,21250.0
+Omar Prieto,Tequila,85000,Támesis,Yohana Elsa Castro,2025-09-03,cancelado,5,425000,21250.0
+Alberto Sánchez,Ron,45000,Colón,Hugo Burbano,2025-08-09,cerrado,15,675000,33750.0
+Tulia Karina Palacios Moreno,Ron,45000,Valle de San José,María Rivera Vargas,2025-09-11,cerrado,12,540000,27000.0
+Flor Gómez Ballesteros,Whisky,90000,Ocamonte,Julio Raúl Agudelo,2025-07-27,cerrado,2,180000,9000.0
+Andrés Brayan Cifuentes,Ron,45000,Ataco,Luis Orlando Herrera,2025-09-16,cancelado,12,540000,27000.0
+Shirley Marcela Vallejo Buitrago,Vino blanco,55000,Planadas,Edgar Javier Gómez,2025-07-30,cancelado,14,770000,38500.0
+Erika Lina Amaya Castro,Whisky,90000,Puerto Boyacá,Yohana Elsa Castro,2025-08-01,pendiente,14,1260000,63000.0
+Estefanía Viviana Betancur Alzate,Aguardiente,25000,Pana Pana,Nubia Alexandra Villamizar López,2025-07-02,pendiente,10,250000,12500.0
+Yesid Benjamín Peña López,Vodka,70000,Mosquera,María Rivera Vargas,2025-09-17,pendiente,3,210000,10500.0
+Paola Vargas Sánchez,Vino tinto,60000,Tenjo,María Rivera Vargas,2025-07-31,pendiente,18,1080000,54000.0
+Cristian Suárez Barreto,Ginebra,65000,Talaigua Nuevo,Nubia Alexandra Villamizar López,2025-07-08,pendiente,7,455000,22750.0
+Hernando Corredor Camacho,Vino tinto,60000,Calamar,Alexander Felipe Martínez González,2025-08-30,cerrado,9,540000,27000.0
+Luz González,Vino blanco,55000,Arcabuco,Hugo Burbano,2025-09-21,cerrado,11,605000,30250.0
+Jorge Jaime Ruiz Martínez,Vino blanco,55000,Guavatá,Luis Orlando Herrera,2025-09-14,cancelado,7,385000,19250.0
+Luis Jhon Vera,Aguardiente,25000,San Sebastián,Roger Juan García Franco,2025-08-19,pendiente,4,100000,5000.0
+Luisa Juana Mendoza Gaitán,Vino blanco,55000,San Francisco,Yohana Elsa Castro,2025-07-14,pendiente,9,495000,24750.0
+Olga Beltrán Arias,Aguardiente,25000,Nóvita,Luis Orlando Herrera,2025-07-21,cerrado,18,450000,22500.0
+Luis Niño,Cerveza,4000,Villarrica,Hugo Burbano,2025-09-19,pendiente,12,48000,2400.0
+Rubén Delgado,Tequila,85000,Inírida,Hugo Burbano,2025-08-29,cancelado,18,1530000,76500.0
+Juan Trujillo Ospina,Ron,45000,Dosquebradas,Edgar Javier Gómez,2025-08-25,pendiente,11,495000,24750.0
+Sara Victoria Salgado Rodríguez,Vodka,70000,Anorí,Yohana Elsa Castro,2025-07-24,cerrado,5,350000,17500.0
+Mireya Pérez,Ron,45000,Carmen del Darién,Edgar Javier Gómez,2025-07-18,pendiente,15,675000,33750.0
+Fabián González,Vino blanco,55000,Buenavista,Luis Orlando Herrera,2025-07-20,pendiente,19,1045000,52250.0
+Olga Tulia Meneses,Champagne,120000,Anorí,Hugo Burbano,2025-08-21,cancelado,10,1200000,60000.0
+Juliana Blanca Torres Ortiz,Tequila,85000,Matanza,Edgar Javier Gómez,2025-07-21,cancelado,6,510000,25500.0
+Dary Hurtado Mendoza,Vino blanco,55000,Arenal,Yohana Elsa Castro,2025-09-23,pendiente,10,550000,27500.0
+Sandra Murillo,Ron,45000,Concepción,Luis Orlando Herrera,2025-07-28,cancelado,17,765000,38250.0
+Elkin Dario Uribe,Champagne,120000,Maicao,Edgar Javier Gómez,2025-08-03,cerrado,11,1320000,66000.0
+Ferney Daniel González,Cerveza,4000,Guamo,María Rivera Vargas,2025-08-20,cerrado,4,16000,800.0
+José Gaitán Vera,Tequila,85000,Tiquisio,Nubia Alexandra Villamizar López,2025-07-04,pendiente,2,170000,8500.0
+Esperanza López,Cerveza,4000,Sopó,Alexander Felipe Martínez González,2025-08-17,cancelado,8,32000,1600.0
+Luis García Pardo,Ginebra,65000,Falan,Yohana Elsa Castro,2025-07-14,pendiente,18,1170000,58500.0
+David Escobar Moreno,Vino blanco,55000,Yolombó,Roger Juan García Franco,2025-07-15,cancelado,18,990000,49500.0
+Alberto Guzmán,Vino tinto,60000,Pueblo Rico,Roger Juan García Franco,2025-08-01,cancelado,12,720000,36000.0
+Gerson Augusto Sánchez,Cerveza,4000,Ciénega,Julio Raúl Agudelo,2025-07-18,cancelado,5,20000,1000.0
+David Víctor Mesa Gómez,Aguardiente,25000,Albania,Ángela Paola Uribe,2025-09-13,cancelado,9,225000,11250.0
+Carlos Rentería,Ron,45000,La Gloria,Yohana Elsa Castro,2025-08-16,cerrado,2,90000,4500.0
+Ruth Liliana Cárdenas Pulido,Champagne,120000,Guayatá,Alexander Felipe Martínez González,2025-07-19,pendiente,12,1440000,72000.0
+Óscar César Vega Acosta,Vino tinto,60000,Tausa,Ángela Paola Uribe,2025-07-11,cerrado,18,1080000,54000.0
+Edith Dayana Acosta,Vodka,70000,Sibundoy,Luis Orlando Herrera,2025-07-28,pendiente,15,1050000,52500.0
+Eugenia Castellanos,Aguardiente,25000,Matanza,Alexander Felipe Martínez González,2025-07-29,pendiente,4,100000,5000.0
+Carlos Sánchez Ballesteros,Tequila,85000,Colón,Alexander Felipe Martínez González,2025-09-12,cerrado,14,1190000,59500.0
+Daniel Freddy Ardila Restrepo,Vino blanco,55000,Jardín,Edgar Javier Gómez,2025-07-20,cerrado,4,220000,11000.0
+Luz Hernández Murillo,Ginebra,65000,El Carmen de Chucurí,Alexander Felipe Martínez González,2025-09-17,pendiente,2,130000,6500.0
+Manuel Wilmar Herrera Franco,Whisky,90000,San Bernardo,Alexander Felipe Martínez González,2025-07-23,cancelado,11,990000,49500.0
+Mateo Bernardo Fonseca,Whisky,90000,La Cruz,Edgar Javier Gómez,2025-08-14,cancelado,16,1440000,72000.0
+Judith María Herrera,Whisky,90000,Gachancipá,Ángela Paola Uribe,2025-07-18,cerrado,17,1530000,76500.0
+Gilma Natalia Giraldo Franco,Ginebra,65000,Boavita,Hugo Burbano,2025-08-02,cancelado,14,910000,45500.0
+María Murillo,Vino blanco,55000,Otanche,Roger Juan García Franco,2025-07-21,cancelado,4,220000,11000.0
+Alex Ángel Peña López,Cerveza,4000,Guateque,Hugo Burbano,2025-08-12,cerrado,16,64000,3200.0
+Beatriz Rodríguez Ramírez,Champagne,120000,Yopal,María Rivera Vargas,2025-08-02,cerrado,18,2160000,108000.0
+Fredy Andrés Márquez,Whisky,90000,Lloró,Alexander Felipe Martínez González,2025-07-27,pendiente,13,1170000,58500.0
+Jorge Mejía,Vino tinto,60000,San Sebastián de Mariquita,María Rivera Vargas,2025-07-10,cerrado,16,960000,48000.0
+Claudia Jenny Rico,Whisky,90000,La Unión,Luis Orlando Herrera,2025-07-30,cancelado,3,270000,13500.0
+Patricia Parra,Vino blanco,55000,El Tablón de Gómez,María Rivera Vargas,2025-08-24,pendiente,18,990000,49500.0
+Constanza Morales,Ron,45000,Berbeo,Roger Juan García Franco,2025-08-15,pendiente,4,180000,9000.0
+Ana Cárdenas,Ginebra,65000,Yacuanquer,Hugo Burbano,2025-09-18,cancelado,8,520000,26000.0
+Oliva Rodríguez Montoya,Champagne,120000,Ábrego,Roger Juan García Franco,2025-07-12,pendiente,18,2160000,108000.0
+David Andrés Ortiz Castro,Tequila,85000,Pijao,Luis Orlando Herrera,2025-08-16,pendiente,7,595000,29750.0
+María Ardila,Tequila,85000,Pasto,Roger Juan García Franco,2025-07-04,cerrado,15,1275000,63750.0
+Luis Cruz,Aguardiente,25000,Nóvita,Yohana Elsa Castro,2025-09-22,pendiente,19,475000,23750.0
+Ofelia Camacho Romero,Vino blanco,55000,Aguazul,Hugo Burbano,2025-09-13,pendiente,3,165000,8250.0
+Wilmer Ortiz,Aguardiente,25000,Yotoco,María Rivera Vargas,2025-08-13,cerrado,17,425000,21250.0
+Fernando Carlos López,Cerveza,4000,La Cumbre,Luis Orlando Herrera,2025-08-11,cancelado,16,64000,3200.0
+Josefina Yudy Muñoz,Ron,45000,Simijaca,Nubia Alexandra Villamizar López,2025-08-20,pendiente,3,135000,6750.0
+Enrique Marín,Vino tinto,60000,El Piñón,Ángela Paola Uribe,2025-07-30,cancelado,14,840000,42000.0
+Harvey Prada Monsalve,Cerveza,4000,Yavaraté,Ángela Paola Uribe,2025-07-18,cancelado,12,48000,2400.0
+Víctor Johan Gómez Romero,Vino blanco,55000,Soledad,Edgar Javier Gómez,2025-09-21,pendiente,9,495000,24750.0
+Álvaro León Loaiza Orozco,Tequila,85000,Belmira,Luis Orlando Herrera,2025-07-27,cerrado,19,1615000,80750.0
+Catalina Yenifer Vargas,Vino tinto,60000,Chiscas,Julio Raúl Agudelo,2025-08-06,cerrado,10,600000,30000.0
+Luis William López Hoyos,Aguardiente,25000,Puerto Arica,Edgar Javier Gómez,2025-07-27,pendiente,4,100000,5000.0
+Adriana Rodríguez González,Whisky,90000,Santiago de Tolú,Julio Raúl Agudelo,2025-07-04,cancelado,17,1530000,76500.0
+Johanna Julia Herrera,Ron,45000,Teorama,Nubia Alexandra Villamizar López,2025-09-10,pendiente,14,630000,31500.0
+Sergio Manuel Moreno,Champagne,120000,Nemocón,Ángela Paola Uribe,2025-09-06,pendiente,7,840000,42000.0
+Efrain Enrique Rodríguez Rivera,Whisky,90000,Chinácota,Yohana Elsa Castro,2025-08-06,cerrado,12,1080000,54000.0
+Leidy Jaramillo,Ron,45000,Tocancipá,Roger Juan García Franco,2025-07-03,cerrado,14,630000,31500.0
+Óscar Carlos Díaz,Vodka,70000,Cajamarca,María Rivera Vargas,2025-07-18,pendiente,14,980000,49000.0
+María Consuelo Valencia,Vodka,70000,Pueblorrico,María Rivera Vargas,2025-08-02,pendiente,8,560000,28000.0
+Cecilia Paz Barrera,Vino tinto,60000,San Juan de Urabá,Edgar Javier Gómez,2025-09-03,pendiente,16,960000,48000.0
+Cielo Arias,Ginebra,65000,Guamal,Yohana Elsa Castro,2025-08-06,pendiente,19,1235000,61750.0
+Henry Michael Castañeda,Whisky,90000,Colón,Edgar Javier Gómez,2025-08-07,cancelado,3,270000,13500.0
+Juan Rodríguez,Vodka,70000,Liborina,Yohana Elsa Castro,2025-07-18,pendiente,11,770000,38500.0
+María López,Vino tinto,60000,Los Palmitos,Hugo Burbano,2025-09-02,pendiente,7,420000,21000.0
+Luz Vásquez Rojas,Cerveza,4000,Acandí,Luis Orlando Herrera,2025-07-28,cerrado,19,76000,3800.0
+Patricia Sofía García Olaya,Cerveza,4000,Confines,Edgar Javier Gómez,2025-09-06,pendiente,6,24000,1200.0
+Lucila Isabel Hurtado,Vino tinto,60000,Sabana de Torres,Ángela Paola Uribe,2025-09-06,cancelado,4,240000,12000.0
+Andrés Hernando Rodríguez Muñoz,Tequila,85000,Fonseca,Alexander Felipe Martínez González,2025-07-25,cancelado,9,765000,38250.0
+Víctor Óscar Ramírez Romero,Vino blanco,55000,Quipile,Alexander Felipe Martínez González,2025-08-27,cerrado,13,715000,35750.0
+Leidy Lilia Sierra,Vodka,70000,Guaitarilla,Hugo Burbano,2025-08-16,pendiente,5,350000,17500.0
+Freddy Jorge Cárdenas,Ginebra,65000,Rondón,María Rivera Vargas,2025-07-10,pendiente,2,130000,6500.0
+Margarita Sofía Marín Álvarez,Tequila,85000,Pajarito,Edgar Javier Gómez,2025-09-05,pendiente,15,1275000,63750.0
+Jairo Stiven Rojas Orjuela,Vino tinto,60000,Encino,Luis Orlando Herrera,2025-07-27,pendiente,15,900000,45000.0
+Blanca Olga Mejía,Vodka,70000,Quebradanegra,Edgar Javier Gómez,2025-07-03,pendiente,12,840000,42000.0
+Camilo Cristian Villamizar,Champagne,120000,Nariño,Yohana Elsa Castro,2025-07-20,cerrado,9,1080000,54000.0
+Andrea Monsalve Ocampo,Ginebra,65000,Maicao,Nubia Alexandra Villamizar López,2025-07-05,cancelado,6,390000,19500.0
+Stiven Enrique Ruiz,Tequila,85000,Puerto Rico,Julio Raúl Agudelo,2025-07-15,cerrado,6,510000,25500.0
+Susana Claudia Martínez Zuluaga,Aguardiente,25000,Ospina,Julio Raúl Agudelo,2025-09-17,cancelado,11,275000,13750.0
+Isabel Torres,Ron,45000,Frontino,Edgar Javier Gómez,2025-07-03,pendiente,6,270000,13500.0
+Maicol Velasco Sánchez,Champagne,120000,Providencia,Nubia Alexandra Villamizar López,2025-09-14,cerrado,17,2040000,102000.0
+Liliana Cecilia González,Tequila,85000,Togüí,Ángela Paola Uribe,2025-07-24,cancelado,12,1020000,51000.0
+Fabián Franklin Pérez Ospino,Vino tinto,60000,Bucarasica,Roger Juan García Franco,2025-09-09,cancelado,4,240000,12000.0
+Elkin Armando Ardila,Whisky,90000,Baraya,Roger Juan García Franco,2025-08-25,pendiente,10,900000,45000.0
+Alejandra Ortiz,Vodka,70000,Paz de Río,Ángela Paola Uribe,2025-08-07,cerrado,15,1050000,52500.0
+Magaly Lina Vásquez Ortiz,Ron,45000,Ataco,Hugo Burbano,2025-08-30,cerrado,17,765000,38250.0
+Ángela Claudia Orozco,Champagne,120000,Tibacuy,Ángela Paola Uribe,2025-07-26,pendiente,8,960000,48000.0
+Diego Moreno,Vino blanco,55000,Yacopí,María Rivera Vargas,2025-09-19,cancelado,13,715000,35750.0
+Antonio Yesid Rojas López,Aguardiente,25000,Guayabetal,Edgar Javier Gómez,2025-07-16,cerrado,14,350000,17500.0
+Alonso Garcés Ramírez,Tequila,85000,Pana Pana,Alexander Felipe Martínez González,2025-07-23,pendiente,16,1360000,68000.0
+Mariana Yesenia González Benítez,Vodka,70000,Puerto Parra,Luis Orlando Herrera,2025-08-09,pendiente,10,700000,35000.0
+Rosa Buitrago,Vino tinto,60000,Ponedera,Hugo Burbano,2025-08-21,cancelado,14,840000,42000.0
+Carmen Delia Rodríguez García,Cerveza,4000,Roncesvalles,Alexander Felipe Martínez González,2025-09-11,cerrado,7,28000,1400.0
+Deisy Eliana Vásquez,Cerveza,4000,La Argentina,Alexander Felipe Martínez González,2025-07-22,cancelado,2,8000,400.0
+Yanet Marcela Castro Mercado,Vino blanco,55000,Santa Helena del Opón,Alexander Felipe Martínez González,2025-09-15,cerrado,19,1045000,52250.0
+José Jaramillo,Vino blanco,55000,Tame,Nubia Alexandra Villamizar López,2025-08-29,cancelado,10,550000,27500.0
+Pablo Iván Ortiz Montoya,Vino blanco,55000,Villanueva,Luis Orlando Herrera,2025-09-10,cancelado,10,550000,27500.0
+Jhon Galvis Arroyo,Champagne,120000,Gramalote,Hugo Burbano,2025-08-11,cancelado,6,720000,36000.0
+Luisa Doris Castro Mendoza,Ginebra,65000,El Peñón,Edgar Javier Gómez,2025-07-13,cancelado,7,455000,22750.0
+Ignacio Castañeda,Whisky,90000,Carepa,Roger Juan García Franco,2025-08-18,cerrado,7,630000,31500.0
+Elmer González,Ginebra,65000,Corrales,Julio Raúl Agudelo,2025-07-12,cancelado,9,585000,29250.0
+Marlene Galindo Córdoba,Whisky,90000,Chima,Nubia Alexandra Villamizar López,2025-07-24,pendiente,18,1620000,81000.0
+Elías Torres Gaitán,Vino blanco,55000,Villanueva,Ángela Paola Uribe,2025-09-16,pendiente,11,605000,30250.0
+Abraham Dagoberto Rendón Cruz,Ginebra,65000,Armenia,Nubia Alexandra Villamizar López,2025-08-09,cerrado,14,910000,45500.0
+Valeria Adriana Gutiérrez,Vino blanco,55000,Contadero,Alexander Felipe Martínez González,2025-09-17,cancelado,3,165000,8250.0
+Elena Ana Pérez,Champagne,120000,Beltrán,Alexander Felipe Martínez González,2025-07-16,cerrado,15,1800000,90000.0
+Mayra Rodríguez,Ginebra,65000,Rivera,Roger Juan García Franco,2025-07-27,pendiente,6,390000,19500.0
+Tatiana Lilia Gallego,Whisky,90000,Salgar,Roger Juan García Franco,2025-09-18,pendiente,4,360000,18000.0
+Jesús Álvarez,Vino tinto,60000,El Peñón,Edgar Javier Gómez,2025-07-29,cerrado,3,180000,9000.0
+Yesenia Lorena Ruiz Torres,Vino tinto,60000,Atrato,Julio Raúl Agudelo,2025-08-01,pendiente,4,240000,12000.0
+Paola García Rubio,Aguardiente,25000,Pueblo Rico,Edgar Javier Gómez,2025-07-01,cerrado,3,75000,3750.0
+Edilson Suárez González,Ron,45000,Chinchiná,Luis Orlando Herrera,2025-07-17,pendiente,2,90000,4500.0
+Álvaro Diego Velasco Caballero,Tequila,85000,Gamarra,Edgar Javier Gómez,2025-07-24,cerrado,19,1615000,80750.0
+Felipe Carlos Sierra Escobar,Whisky,90000,La Unión,Edgar Javier Gómez,2025-07-12,cancelado,16,1440000,72000.0
+Mary Aida Martínez Lozano,Vino tinto,60000,Maripí,Nubia Alexandra Villamizar López,2025-08-12,cerrado,16,960000,48000.0
+Domingo Delgado,Vino blanco,55000,Saboyá,Roger Juan García Franco,2025-07-15,cancelado,13,715000,35750.0
+Fernanda Adriana Márquez,Vodka,70000,Córdoba,Luis Orlando Herrera,2025-07-06,cancelado,14,980000,49000.0
+Martín Fidel García,Aguardiente,25000,Guacarí,Julio Raúl Agudelo,2025-08-24,pendiente,16,400000,20000.0
+Luz Salazar Castro,Tequila,85000,Puerto Boyacá,Yohana Elsa Castro,2025-09-12,cerrado,2,170000,8500.0
+Antonio Murillo,Tequila,85000,Ponedera,Roger Juan García Franco,2025-07-29,cerrado,7,595000,29750.0
+Enrique Orlando Parra Ramírez,Whisky,90000,Paipa,Hugo Burbano,2025-09-04,cancelado,17,1530000,76500.0
+Patricia Kelly Torres Pinto,Cerveza,4000,La Guadalupe,Edgar Javier Gómez,2025-08-22,cerrado,19,76000,3800.0
+Ricardo Edgar Silva Vargas,Champagne,120000,Girardota,Nubia Alexandra Villamizar López,2025-07-16,cerrado,17,2040000,102000.0
+Eliana Dina Padilla Osorio,Ron,45000,Manta,Roger Juan García Franco,2025-07-31,cancelado,8,360000,18000.0
+Lilia Gloria Jiménez,Vino blanco,55000,La Tebaida,Ángela Paola Uribe,2025-09-13,cancelado,8,440000,22000.0
+Edisson Soto Rodríguez,Champagne,120000,Pensilvania,Yohana Elsa Castro,2025-08-09,pendiente,13,1560000,78000.0
+Mirian Jaimes Rivera,Aguardiente,25000,El Paso,María Rivera Vargas,2025-09-18,cancelado,13,325000,16250.0
+María Luz Vargas,Cerveza,4000,Puerto Wilches,Edgar Javier Gómez,2025-08-27,cancelado,10,40000,2000.0
+Arnulfo Maldonado Londoño,Ginebra,65000,Filadelfia,Ángela Paola Uribe,2025-07-13,cancelado,15,975000,48750.0
+María Sánchez,Vino blanco,55000,Pailitas,Hugo Burbano,2025-08-28,cancelado,2,110000,5500.0
+Hernando Gerardo Franco,Vodka,70000,San Carlos de Guaroa,María Rivera Vargas,2025-09-12,cerrado,17,1190000,59500.0
+Ana Franco,Tequila,85000,Puerto Caicedo,Edgar Javier Gómez,2025-08-02,cerrado,7,595000,29750.0
+Mario González Restrepo,Ron,45000,San Eduardo,Luis Orlando Herrera,2025-08-26,cerrado,2,90000,4500.0
+María Paola Ardila Forero,Cerveza,4000,Paz de Río,Roger Juan García Franco,2025-07-12,pendiente,8,32000,1600.0
+Luis Caballero Londoño,Vodka,70000,San Pablo de Borbur,María Rivera Vargas,2025-08-11,cancelado,8,560000,28000.0
+Yecid Edgar Aguirre,Cerveza,4000,Quimbaya,Roger Juan García Franco,2025-07-26,cancelado,2,8000,400.0
+Rocío Sandra Arévalo,Champagne,120000,Santa Lucía,Nubia Alexandra Villamizar López,2025-07-10,pendiente,16,1920000,96000.0
+José Gutiérrez Álvarez,Vino tinto,60000,Altos del Rosario,Julio Raúl Agudelo,2025-08-03,cerrado,9,540000,27000.0
+José Santiago Muñoz Narváez,Vino blanco,55000,Cali,Hugo Burbano,2025-08-16,cerrado,2,110000,5500.0
+Jair Cristian Marín Duque,Ginebra,65000,Samaniego,Alexander Felipe Martínez González,2025-07-06,cancelado,12,780000,39000.0
+Julián Chacón,Ginebra,65000,Guadalupe,Luis Orlando Herrera,2025-08-19,pendiente,10,650000,32500.0
+Yamile Katherine Hernández,Ron,45000,Viracachá,Luis Orlando Herrera,2025-09-11,cancelado,6,270000,13500.0
+María Mena,Cerveza,4000,La Florida,Luis Orlando Herrera,2025-08-25,cerrado,6,24000,1200.0
+Carlos Romero,Ron,45000,Chíquiza,Edgar Javier Gómez,2025-08-28,pendiente,13,585000,29250.0
+Helena López Rojas,Vodka,70000,Morroa,Edgar Javier Gómez,2025-09-07,pendiente,8,560000,28000.0
+José Cortés Galvis,Ron,45000,Soledad,María Rivera Vargas,2025-07-30,pendiente,5,225000,11250.0
+Juan Muñoz,Champagne,120000,Argelia,Luis Orlando Herrera,2025-07-15,pendiente,12,1440000,72000.0
+Luz Esperanza Cardona,Cerveza,4000,Calamar,Roger Juan García Franco,2025-08-18,cerrado,8,32000,1600.0
+Alejandra Cristina Romero,Whisky,90000,San Antonio del Tequendama,Julio Raúl Agudelo,2025-08-24,cerrado,10,900000,45000.0
+David Palacios,Aguardiente,25000,Rionegro,Julio Raúl Agudelo,2025-09-03,cerrado,12,300000,15000.0
+Andrés Jesús Sánchez Rodríguez,Whisky,90000,Balboa,Alexander Felipe Martínez González,2025-08-21,cancelado,13,1170000,58500.0
+Teresa Valencia Díaz,Ron,45000,Dosquebradas,Roger Juan García Franco,2025-07-15,pendiente,14,630000,31500.0
+Martha Adriana Pérez Ríos,Vino tinto,60000,Ábrego,Julio Raúl Agudelo,2025-07-23,pendiente,14,840000,42000.0
+Alberto Melo López,Vino tinto,60000,Puerto Alegría,Hugo Burbano,2025-07-23,cerrado,12,720000,36000.0
+Nidia Rojas,Cerveza,4000,Valparaíso,Alexander Felipe Martínez González,2025-08-16,pendiente,19,76000,3800.0
+Julieth Liliana Moreno Patiño,Vino blanco,55000,Morales,Edgar Javier Gómez,2025-08-08,cerrado,13,715000,35750.0
+Andrés Joaquín Bonilla,Aguardiente,25000,Zapayán,Nubia Alexandra Villamizar López,2025-07-15,cerrado,10,250000,12500.0
+Lorena Lara,Vino tinto,60000,San José de Toluviejo,Roger Juan García Franco,2025-07-12,cancelado,12,720000,36000.0
+Segundo Alfredo Arango,Vodka,70000,Villarrica,Julio Raúl Agudelo,2025-08-16,pendiente,4,280000,14000.0
+Felipe Ricardo Salas,Champagne,120000,San Roque,Edgar Javier Gómez,2025-08-06,cancelado,11,1320000,66000.0
+Alberto Mauricio Ramírez,Whisky,90000,Susa,Roger Juan García Franco,2025-07-05,cerrado,10,900000,45000.0
+María Arango Guerrero,Vodka,70000,Landázuri,Hugo Burbano,2025-08-13,pendiente,5,350000,17500.0
+José Alexander Rendón,Vino tinto,60000,Chivor,Edgar Javier Gómez,2025-09-10,cerrado,5,300000,15000.0
+María Elena González Ortega,Vodka,70000,Ginebra,Edgar Javier Gómez,2025-08-20,cerrado,15,1050000,52500.0
+Jair Ocampo,Tequila,85000,Lourdes,Julio Raúl Agudelo,2025-08-22,cancelado,12,1020000,51000.0
+Roberto Valencia,Ron,45000,Samaná,Nubia Alexandra Villamizar López,2025-07-24,pendiente,14,630000,31500.0
+José Velásquez,Cerveza,4000,Sucre,Hugo Burbano,2025-09-09,pendiente,19,76000,3800.0
+Lucía Marlene Torres,Cerveza,4000,Oiba,Yohana Elsa Castro,2025-07-15,cerrado,8,32000,1600.0
+Patricia García López,Whisky,90000,Caicedonia,Edgar Javier Gómez,2025-08-13,cancelado,7,630000,31500.0
+Mauricio Rodríguez,Ginebra,65000,Cómbita,Hugo Burbano,2025-07-14,pendiente,5,325000,16250.0
+María Laura Hernández Rivera,Tequila,85000,Jamundí,Hugo Burbano,2025-09-18,cancelado,14,1190000,59500.0
+Judith Ibarra Rodríguez,Ginebra,65000,Quebradanegra,Edgar Javier Gómez,2025-08-07,cerrado,19,1235000,61750.0
+Claudia Carolina Suárez Rodríguez,Vino blanco,55000,Puerto Rico,Edgar Javier Gómez,2025-09-01,cerrado,7,385000,19250.0
+Rodolfo Rincón,Ron,45000,Bolívar,Hugo Burbano,2025-09-09,cancelado,11,495000,24750.0
+David Zapata Córdoba,Vodka,70000,Oiba,María Rivera Vargas,2025-07-29,pendiente,15,1050000,52500.0
+José Marín,Whisky,90000,Tenza,Edgar Javier Gómez,2025-07-02,cerrado,15,1350000,67500.0
+Jesús Castillo,Aguardiente,25000,Trinidad,Luis Orlando Herrera,2025-07-26,cancelado,17,425000,21250.0
+Carlos Gaviria Salcedo,Ron,45000,Belén,Nubia Alexandra Villamizar López,2025-07-14,cancelado,8,360000,18000.0
+Karol García Torres,Ron,45000,Venecia,Edgar Javier Gómez,2025-09-02,cerrado,5,225000,11250.0
+Ana Alba López,Cerveza,4000,Nariño,María Rivera Vargas,2025-08-29,pendiente,2,8000,400.0
+María Diana Cárdenas,Vodka,70000,Albán,María Rivera Vargas,2025-09-13,cerrado,4,280000,14000.0
+Jorge Mosquera Bedoya,Ginebra,65000,San Vicente Ferrer,Edgar Javier Gómez,2025-08-09,cerrado,15,975000,48750.0
+Olga García,Vino tinto,60000,Toribío,Yohana Elsa Castro,2025-07-05,pendiente,8,480000,24000.0
+Helena Ana Mejía Castro,Tequila,85000,Puerto Escondido,Julio Raúl Agudelo,2025-09-22,cerrado,12,1020000,51000.0
+Iván Paulo Galvis,Champagne,120000,Pamplonita,Julio Raúl Agudelo,2025-08-18,cancelado,11,1320000,66000.0
+Carolina Lucía Corredor,Vodka,70000,Restrepo,Edgar Javier Gómez,2025-09-23,pendiente,17,1190000,59500.0
+Camilo William Salazar,Ginebra,65000,Santa Rosa,Alexander Felipe Martínez González,2025-09-12,cerrado,2,130000,6500.0
+Fernando Orlando Álvarez,Aguardiente,25000,Salazar,Luis Orlando Herrera,2025-09-16,cerrado,9,225000,11250.0
+Uriel Moreno Cifuentes,Vino blanco,55000,Yaguará,Ángela Paola Uribe,2025-08-16,cancelado,13,715000,35750.0
+Cristina Melissa Forero Vallejo,Ginebra,65000,Ubaque,Ángela Paola Uribe,2025-08-28,cancelado,18,1170000,58500.0
+Libia Peña,Vino tinto,60000,El Dovio,Luis Orlando Herrera,2025-08-21,cancelado,13,780000,39000.0
+José Rincón,Aguardiente,25000,Bituima,Yohana Elsa Castro,2025-08-04,cerrado,4,100000,5000.0
+Mauricio Edgar Rivera Campo,Ron,45000,Manaure,Yohana Elsa Castro,2025-08-23,pendiente,19,855000,42750.0
+Julio Mejía,Cerveza,4000,Villavicencio,Hugo Burbano,2025-07-03,pendiente,5,20000,1000.0
+Leidy Sánchez,Cerveza,4000,El Castillo,María Rivera Vargas,2025-09-10,cerrado,10,40000,2000.0
+Luis Cristian Gallego,Aguardiente,25000,Guadalupe,Nubia Alexandra Villamizar López,2025-07-01,pendiente,18,450000,22500.0
+María Marcela Bastidas Suárez,Cerveza,4000,Mistrató,Edgar Javier Gómez,2025-07-04,cancelado,15,60000,3000.0
+Diana Amparo Márquez Vargas,Champagne,120000,Sampués,Roger Juan García Franco,2025-09-08,cancelado,4,480000,24000.0
+Luz Peña,Whisky,90000,Mallama,Julio Raúl Agudelo,2025-07-29,pendiente,14,1260000,63000.0
+Isabel Martha Hurtado Suárez,Champagne,120000,Arjona,Nubia Alexandra Villamizar López,2025-08-08,pendiente,8,960000,48000.0
+Carlos Giraldo,Ginebra,65000,Guapi,Julio Raúl Agudelo,2025-07-28,cancelado,12,780000,39000.0
+Iván Luis Ramírez,Aguardiente,25000,Galapa,Ángela Paola Uribe,2025-07-02,cerrado,10,250000,12500.0
+Daniela Ríos Bedoya,Vodka,70000,Puerto Rico,Yohana Elsa Castro,2025-07-11,cerrado,4,280000,14000.0
+Luis González,Vino blanco,55000,Cértegui,Julio Raúl Agudelo,2025-07-03,pendiente,16,880000,44000.0
+Alirio Rafael Nieto,Cerveza,4000,San Miguel,Hugo Burbano,2025-08-13,pendiente,16,64000,3200.0
+Margarita Peña Torres,Aguardiente,25000,San Diego,Nubia Alexandra Villamizar López,2025-09-23,cancelado,12,300000,15000.0
+Yuli Muñoz,Ron,45000,Manatí,Alexander Felipe Martínez González,2025-08-31,pendiente,8,360000,18000.0
+Judith Beltrán,Whisky,90000,San Bernardo,Ángela Paola Uribe,2025-07-24,cancelado,2,180000,9000.0
+Paola Álvarez,Ron,45000,Algarrobo,Ángela Paola Uribe,2025-07-06,cerrado,16,720000,36000.0
+Yaneth Lizeth Rivera,Aguardiente,25000,Pensilvania,Luis Orlando Herrera,2025-09-22,cancelado,10,250000,12500.0
+Rosa Laura Cantillo Benavides,Aguardiente,25000,Puerto Rondón,Alexander Felipe Martínez González,2025-07-31,pendiente,6,150000,7500.0
+Daniel Ortega,Ron,45000,Garzón,Edgar Javier Gómez,2025-07-27,pendiente,4,180000,9000.0
+Daniel Osorio Londoño,Vino tinto,60000,El Zulia,Yohana Elsa Castro,2025-09-06,cerrado,4,240000,12000.0
+Andrés Díaz,Aguardiente,25000,Cali,María Rivera Vargas,2025-07-19,pendiente,5,125000,6250.0
+Giovanni Alfredo Páez,Vodka,70000,Uribe,María Rivera Vargas,2025-08-31,cancelado,19,1330000,66500.0
+Liliana Edna García Hernández,Aguardiente,25000,Restrepo,Julio Raúl Agudelo,2025-07-01,cerrado,16,400000,20000.0
+Marina Contreras,Vino blanco,55000,Labateca,Edgar Javier Gómez,2025-08-08,pendiente,5,275000,13750.0
+Herney Jaramillo,Vodka,70000,Rondón,Julio Raúl Agudelo,2025-08-12,pendiente,14,980000,49000.0
+Alonso Carlos Salas Bedoya,Vino tinto,60000,Arbeláez,Yohana Elsa Castro,2025-07-17,pendiente,11,660000,33000.0
+Frank Vergara,Tequila,85000,Santa Cruz de Mompox,Yohana Elsa Castro,2025-09-08,cerrado,13,1105000,55250.0
+Estella Garzón,Whisky,90000,Papunahua,Alexander Felipe Martínez González,2025-07-21,cerrado,10,900000,45000.0
+Kevin Rafael León Rodríguez,Whisky,90000,Malambo,Ángela Paola Uribe,2025-08-19,cancelado,3,270000,13500.0
+Patricia Rojas Correa,Champagne,120000,Rondón,Julio Raúl Agudelo,2025-07-13,cerrado,16,1920000,96000.0
+Omar Carlos Quintero Perdomo,Ron,45000,Santa Rosa de Osos,Edgar Javier Gómez,2025-08-21,cancelado,5,225000,11250.0
+José Castro,Ginebra,65000,Curillo,Ángela Paola Uribe,2025-09-03,cancelado,9,585000,29250.0
+Luis Bravo,Tequila,85000,Fuente de Oro,Hugo Burbano,2025-09-04,cerrado,9,765000,38250.0
+Jhon Niño,Ginebra,65000,La Celia,Edgar Javier Gómez,2025-08-06,cancelado,7,455000,22750.0
+Jairo León Ospina,Tequila,85000,Urumita,Julio Raúl Agudelo,2025-07-05,pendiente,4,340000,17000.0
+Eduardo Javier Romero,Vino blanco,55000,Sibaté,Yohana Elsa Castro,2025-08-17,pendiente,19,1045000,52250.0
+Julio Antonio Sánchez,Whisky,90000,Zetaquira,Hugo Burbano,2025-08-19,cerrado,8,720000,36000.0
+Nelson Antonio Sánchez Benítez,Champagne,120000,Concepción,Nubia Alexandra Villamizar López,2025-07-21,cerrado,14,1680000,84000.0
+Marina Rojas,Vodka,70000,Timaná,Ángela Paola Uribe,2025-08-17,cancelado,19,1330000,66500.0
+Diego Montes,Vino tinto,60000,Curillo,Luis Orlando Herrera,2025-08-29,pendiente,16,960000,48000.0
+Adriana Lizeth Zuluaga Niño,Ron,45000,Saldaña,María Rivera Vargas,2025-07-28,pendiente,12,540000,27000.0
+Ana Mejía Gutiérrez,Vodka,70000,San Vicente de Chucurí,Alexander Felipe Martínez González,2025-08-30,cancelado,7,490000,24500.0
+Alejandro Augusto Meza,Champagne,120000,Valle de San Juan,Luis Orlando Herrera,2025-08-09,pendiente,16,1920000,96000.0
+Luz Alexandra Flórez,Vodka,70000,Venecia,Edgar Javier Gómez,2025-08-06,cancelado,12,840000,42000.0
+Claudia Kelly Soto Correa,Whisky,90000,Calamar,Nubia Alexandra Villamizar López,2025-09-14,cancelado,13,1170000,58500.0
+Oliva Beatriz Ortega Orozco,Champagne,120000,Imués,Julio Raúl Agudelo,2025-09-16,cancelado,3,360000,18000.0
+Ingrid Ortega Salazar,Vino blanco,55000,El Banco,Luis Orlando Herrera,2025-08-26,cancelado,19,1045000,52250.0
+Cristina Córdoba Acosta,Vino blanco,55000,Guasca,Julio Raúl Agudelo,2025-09-15,cancelado,14,770000,38500.0
+Margarita Pacheco Castillo,Ginebra,65000,Pamplonita,Julio Raúl Agudelo,2025-09-16,cerrado,4,260000,13000.0
+Yésica Diana Chacón,Tequila,85000,Medio Baudó,Luis Orlando Herrera,2025-08-12,pendiente,9,765000,38250.0
+Andrea Yenny Restrepo Castillo,Vino blanco,55000,Santo Domingo,Edgar Javier Gómez,2025-08-17,cerrado,10,550000,27500.0
+Nora Ruiz Jaramillo,Vodka,70000,Acandí,Roger Juan García Franco,2025-07-14,pendiente,6,420000,21000.0
+María Paola López,Tequila,85000,El Bagre,Nubia Alexandra Villamizar López,2025-07-01,pendiente,18,1530000,76500.0
+Diego Garzón Paz,Aguardiente,25000,La Guadalupe,Roger Juan García Franco,2025-07-06,cancelado,13,325000,16250.0
+Andrea Esperanza Meza,Tequila,85000,Restrepo,Luis Orlando Herrera,2025-07-12,cerrado,5,425000,21250.0
+Marisol Rojas,Champagne,120000,Falan,María Rivera Vargas,2025-07-19,cancelado,9,1080000,54000.0
+Miguel Triana,Whisky,90000,Florencia,Hugo Burbano,2025-08-03,cerrado,9,810000,40500.0
+Sandra Martínez,Vodka,70000,San Martín de Loba,María Rivera Vargas,2025-09-11,pendiente,5,350000,17500.0
+Fernanda Lidia Rico,Tequila,85000,Sogamoso,Roger Juan García Franco,2025-07-24,cerrado,16,1360000,68000.0
+Lorena Romero Gonzáles,Tequila,85000,Necoclí,Hugo Burbano,2025-07-20,cancelado,2,170000,8500.0
+Armando Julio Flórez Alarcón,Vodka,70000,San Andrés de Sotavento,Hugo Burbano,2025-08-11,cerrado,15,1050000,52500.0
+Danilo José González Ramírez,Aguardiente,25000,Cajibío,Luis Orlando Herrera,2025-09-14,cancelado,11,275000,13750.0
+Rosa Diana Meneses,Cerveza,4000,Barranca de Upía,Roger Juan García Franco,2025-08-06,pendiente,5,20000,1000.0
+Rocío Cecilia Rojas Ramírez,Aguardiente,25000,La Uvita,María Rivera Vargas,2025-07-23,cerrado,13,325000,16250.0
+César Luis Díaz Pérez,Vodka,70000,San Pablo,Yohana Elsa Castro,2025-08-08,cancelado,17,1190000,59500.0
+María Salazar Velásquez,Champagne,120000,Salgar,Roger Juan García Franco,2025-08-24,cancelado,2,240000,12000.0
+Rosa Loaiza Gaitán,Vodka,70000,El Tarra,Ángela Paola Uribe,2025-07-04,cerrado,15,1050000,52500.0
+Cristian Álvaro Cardona,Aguardiente,25000,Palmito,Nubia Alexandra Villamizar López,2025-08-10,cerrado,3,75000,3750.0
+Sandra Zapata Rincón,Champagne,120000,Suárez,Ángela Paola Uribe,2025-09-02,pendiente,9,1080000,54000.0
+William Mauricio Zapata Agudelo,Tequila,85000,María la Baja,Hugo Burbano,2025-07-26,pendiente,19,1615000,80750.0
+Fernanda Omaira Gamboa Castrillón,Ron,45000,La Vega,Luis Orlando Herrera,2025-08-12,cerrado,3,135000,6750.0
+Luis Jairo Santos,Champagne,120000,Villanueva,Luis Orlando Herrera,2025-09-20,cerrado,12,1440000,72000.0
+Adolfo Garzón,Vino blanco,55000,San Francisco,Yohana Elsa Castro,2025-09-15,pendiente,10,550000,27500.0
+Yaneth Méndez,Vino tinto,60000,Colombia,Hugo Burbano,2025-08-10,cancelado,2,120000,6000.0
+Amparo López Jiménez,Ginebra,65000,Natagaima,Alexander Felipe Martínez González,2025-08-05,cancelado,16,1040000,52000.0
+Luz García,Vodka,70000,Yavaraté,Nubia Alexandra Villamizar López,2025-09-12,pendiente,16,1120000,56000.0
+Patricia Mireya Mendoza Hernández,Vodka,70000,Puerto Rondón,Ángela Paola Uribe,2025-07-13,cerrado,7,490000,24500.0
+Paola María García,Champagne,120000,Taraira,Julio Raúl Agudelo,2025-07-11,cerrado,3,360000,18000.0
+Mauricio Víctor Pinto,Whisky,90000,Córdoba,María Rivera Vargas,2025-08-12,pendiente,14,1260000,63000.0
+Ricardo Herrera Álvarez,Vodka,70000,Guapotá,Alexander Felipe Martínez González,2025-08-08,cerrado,7,490000,24500.0
+Juan Gutiérrez Rodríguez,Aguardiente,25000,Roldanillo,María Rivera Vargas,2025-07-10,cerrado,12,300000,15000.0
+Marina Quintero,Tequila,85000,Belén,Yohana Elsa Castro,2025-07-16,pendiente,10,850000,42500.0
+Inés Alvarado Rodríguez,Cerveza,4000,Leticia,Nubia Alexandra Villamizar López,2025-07-02,cancelado,17,68000,3400.0
+Eugenia Claudia Cardozo,Ginebra,65000,San Juan de Urabá,Alexander Felipe Martínez González,2025-07-27,cerrado,6,390000,19500.0
+Felipe Octavio Melo,Vino blanco,55000,Moñitos,Hugo Burbano,2025-09-03,cancelado,13,715000,35750.0
+Esteban Córdoba,Whisky,90000,Yavaraté,Alexander Felipe Martínez González,2025-07-02,cerrado,9,810000,40500.0
+Gilma Milena Cortés Leal,Champagne,120000,Retiro,Luis Orlando Herrera,2025-08-06,pendiente,10,1200000,60000.0
+Eduardo González García,Champagne,120000,El Rosal,Yohana Elsa Castro,2025-08-31,cerrado,19,2280000,114000.0
+Claudia Torres,Aguardiente,25000,Bochalema,Julio Raúl Agudelo,2025-07-04,cancelado,3,75000,3750.0
+Felipe López,Vino blanco,55000,Galán,Alexander Felipe Martínez González,2025-07-31,pendiente,15,825000,41250.0
+Eduardo Fernández Ramírez,Ginebra,65000,Sevilla,Yohana Elsa Castro,2025-08-22,pendiente,9,585000,29250.0
+Lina Paola Rojas,Ron,45000,San Fernando,Alexander Felipe Martínez González,2025-08-07,cerrado,6,270000,13500.0
+Virginia Vanesa Santos,Ginebra,65000,La Pintada,Alexander Felipe Martínez González,2025-08-12,pendiente,15,975000,48750.0
+Andrés Díaz Mercado,Vino tinto,60000,La Chorrera,Roger Juan García Franco,2025-08-06,cerrado,19,1140000,57000.0
+Isabel Vanegas Ramírez,Aguardiente,25000,Belén,Roger Juan García Franco,2025-08-03,pendiente,19,475000,23750.0
+Miller Gustavo Flórez,Vino tinto,60000,Yotoco,Yohana Elsa Castro,2025-09-05,cerrado,4,240000,12000.0
+Carlos Jair García,Aguardiente,25000,Lejanías,Nubia Alexandra Villamizar López,2025-09-15,pendiente,17,425000,21250.0
+Luz Estefanía Vega,Ginebra,65000,Morelia,Luis Orlando Herrera,2025-08-18,pendiente,16,1040000,52000.0
+Gloria Nubia Arrieta,Vino tinto,60000,Cumaral,Edgar Javier Gómez,2025-09-09,cerrado,6,360000,18000.0
+Wilson Luna Jiménez,Ginebra,65000,Alpujarra,María Rivera Vargas,2025-07-16,cerrado,6,390000,19500.0
+Franklin Córdoba,Ginebra,65000,Pulí,Luis Orlando Herrera,2025-07-29,pendiente,12,780000,39000.0
+Graciela Ramírez,Tequila,85000,Labranzagrande,Yohana Elsa Castro,2025-07-05,cerrado,17,1445000,72250.0
+Joan Arturo Sandoval Gutiérrez,Vino blanco,55000,Bojayá,Nubia Alexandra Villamizar López,2025-08-09,pendiente,9,495000,24750.0
+Luz Marina Arenas Velásquez,Vino blanco,55000,Toro,Julio Raúl Agudelo,2025-08-25,cancelado,19,1045000,52250.0
+María Ávila Castillo,Cerveza,4000,La Peña,Yohana Elsa Castro,2025-08-06,cerrado,2,8000,400.0
+Azucena Ríos,Whisky,90000,Madrid,Nubia Alexandra Villamizar López,2025-09-16,cerrado,14,1260000,63000.0
+Milena Esperanza Molano,Vino blanco,55000,Villa de Leyva,Ángela Paola Uribe,2025-08-26,cerrado,19,1045000,52250.0
+Jaime Vargas,Vodka,70000,San Cayetano,Roger Juan García Franco,2025-08-13,cancelado,15,1050000,52500.0
+Ángel Silva García,Vodka,70000,El Calvario,Luis Orlando Herrera,2025-07-05,cancelado,5,350000,17500.0
+David David Méndez Torres,Tequila,85000,Roldanillo,Roger Juan García Franco,2025-07-03,cerrado,5,425000,21250.0
+Rosa Rodríguez Solano,Whisky,90000,Soacha,Alexander Felipe Martínez González,2025-07-15,cancelado,5,450000,22500.0
+Jorge Wilmer Romero Ramírez,Cerveza,4000,Risaralda,Roger Juan García Franco,2025-07-03,pendiente,18,72000,3600.0
+Victoria Erika Ramírez Ramírez,Ron,45000,Turbaná,Alexander Felipe Martínez González,2025-09-14,pendiente,8,360000,18000.0
+Josué Andrés Valencia,Vino tinto,60000,San Sebastián,Yohana Elsa Castro,2025-08-03,pendiente,14,840000,42000.0
+Cecilia Rodríguez,Vodka,70000,Villavicencio,Roger Juan García Franco,2025-09-18,pendiente,14,980000,49000.0
+Blanca María Jaramillo,Aguardiente,25000,Belmira,Nubia Alexandra Villamizar López,2025-07-26,cerrado,13,325000,16250.0
+Astrid Mena,Vodka,70000,Belmira,Julio Raúl Agudelo,2025-07-31,cerrado,18,1260000,63000.0
+Flor Ramírez Sierra,Champagne,120000,Ricaurte,Alexander Felipe Martínez González,2025-09-08,cerrado,10,1200000,60000.0
+Nelson Torres Narváez,Vino tinto,60000,Sabanas de San Ángel,Ángela Paola Uribe,2025-09-11,cancelado,3,180000,9000.0
+Andrés García,Ron,45000,Chinú,Hugo Burbano,2025-09-23,pendiente,18,810000,40500.0
+Andrés Alejandro Giraldo Chacón,Cerveza,4000,El Tablón de Gómez,Alexander Felipe Martínez González,2025-08-11,pendiente,19,76000,3800.0
+Amparo Ana Hernández,Aguardiente,25000,Soracá,Nubia Alexandra Villamizar López,2025-09-23,cancelado,2,50000,2500.0
+Wilson Domínguez,Vodka,70000,El Tambo,Julio Raúl Agudelo,2025-07-21,cancelado,10,700000,35000.0
+Sofía Torres Ayala,Cerveza,4000,Villa Rica,Luis Orlando Herrera,2025-08-15,pendiente,17,68000,3400.0
+María Alexandra Gallego Herrera,Cerveza,4000,Bahía Solano,Julio Raúl Agudelo,2025-09-09,cerrado,13,52000,2600.0
+Fabián Rangel Ochoa,Ginebra,65000,Úmbita,Alexander Felipe Martínez González,2025-08-03,pendiente,6,390000,19500.0
+Stella Gamboa Chaparro,Ginebra,65000,San José de Pare,Julio Raúl Agudelo,2025-08-19,cerrado,10,650000,32500.0
+Carlos Rodríguez,Vodka,70000,Arboledas,Ángela Paola Uribe,2025-08-24,cerrado,3,210000,10500.0
+Constanza Torres,Aguardiente,25000,Santiago,María Rivera Vargas,2025-07-16,cerrado,9,225000,11250.0
+Claudia Amparo Roa García,Whisky,90000,Guasca,María Rivera Vargas,2025-08-08,cancelado,18,1620000,81000.0
+Alfonso Carlos Rodríguez,Vino blanco,55000,Socha,Hugo Burbano,2025-08-19,pendiente,7,385000,19250.0
+Ernesto Ramírez Gonzáles,Ron,45000,Buriticá,Yohana Elsa Castro,2025-08-30,cerrado,8,360000,18000.0
+Andrey Ardila Espinosa,Tequila,85000,Becerril,Julio Raúl Agudelo,2025-08-06,cancelado,14,1190000,59500.0
+Beatriz Elena Rivas Ramos,Champagne,120000,El Cairo,Hugo Burbano,2025-09-02,pendiente,10,1200000,60000.0
+María Luz Rivera,Vodka,70000,Anzá,Ángela Paola Uribe,2025-09-17,cerrado,18,1260000,63000.0
+Natalia Mejía,Champagne,120000,Madrid,Julio Raúl Agudelo,2025-08-12,cancelado,14,1680000,84000.0
+Camilo Carlos Contreras Rentería,Tequila,85000,San José de Miranda,Hugo Burbano,2025-09-01,pendiente,18,1530000,76500.0
+Evelio José Ramírez Palacios,Ron,45000,Santa Marta,María Rivera Vargas,2025-07-03,cerrado,11,495000,24750.0
+Omar Francisco Cano Caballero,Champagne,120000,San Luis,Yohana Elsa Castro,2025-08-08,cerrado,15,1800000,90000.0
+Ángela Edith Serna,Whisky,90000,Carmen del Darién,Yohana Elsa Castro,2025-07-03,pendiente,4,360000,18000.0
+Lidia Silva,Vino tinto,60000,Nimaima,Hugo Burbano,2025-07-08,cancelado,6,360000,18000.0
+Lina Yolima Galeano,Vodka,70000,Amalfi,Julio Raúl Agudelo,2025-08-15,cerrado,19,1330000,66500.0
+Rosa Yazmín Ospina Fajardo,Whisky,90000,Marmato,Edgar Javier Gómez,2025-09-03,pendiente,8,720000,36000.0
+Stella Luisa Lozano Betancur,Vodka,70000,Tibirita,Yohana Elsa Castro,2025-08-19,pendiente,15,1050000,52500.0
+Nora Pérez Gómez,Vodka,70000,Puerto Santander,Nubia Alexandra Villamizar López,2025-07-06,pendiente,5,350000,17500.0
+Reinaldo Julio Villamil,Ron,45000,El Piñón,María Rivera Vargas,2025-08-14,cerrado,10,450000,22500.0
+Angélica Cristina Martínez Arrieta,Ron,45000,El Rosal,Roger Juan García Franco,2025-08-28,cancelado,15,675000,33750.0
+Verónica Méndez Gutiérrez,Ginebra,65000,Ramiriquí,Yohana Elsa Castro,2025-08-15,cancelado,16,1040000,52000.0
+Consuelo Paola Vanegas,Ron,45000,Lloró,Alexander Felipe Martínez González,2025-08-14,pendiente,6,270000,13500.0
+Patricia Páez,Ron,45000,Nóvita,Hugo Burbano,2025-09-09,cerrado,15,675000,33750.0
+Kelly Ocampo,Tequila,85000,Manta,Roger Juan García Franco,2025-08-15,pendiente,2,170000,8500.0
+Kevin Ever Vargas Buitrago,Ginebra,65000,Une,Luis Orlando Herrera,2025-08-27,cerrado,12,780000,39000.0
+Milena Gloria González,Vodka,70000,Jesús María,Hugo Burbano,2025-09-09,cerrado,4,280000,14000.0
+José Javier Oviedo,Champagne,120000,Prado,Luis Orlando Herrera,2025-09-22,cerrado,7,840000,42000.0
+Manuel Francisco Arévalo Castro,Champagne,120000,Anapoima,Roger Juan García Franco,2025-08-03,pendiente,16,1920000,96000.0
+Gloria María Ramírez Ortiz,Champagne,120000,Silvania,Edgar Javier Gómez,2025-09-12,pendiente,7,840000,42000.0
+Liliana Salgado Parra,Vodka,70000,Anapoima,Roger Juan García Franco,2025-07-01,cerrado,18,1260000,63000.0
+Stella Consuelo Reyes,Ginebra,65000,Concepción,Ángela Paola Uribe,2025-08-15,cerrado,3,195000,9750.0
+Fredy Rodríguez Ballesteros,Cerveza,4000,Íquira,Julio Raúl Agudelo,2025-07-17,pendiente,19,76000,3800.0
+Mary Cruz Mosquera,Tequila,85000,San José del Palmar,Yohana Elsa Castro,2025-07-05,cancelado,19,1615000,80750.0
+María Luisa Arias,Whisky,90000,Plato,Roger Juan García Franco,2025-08-28,cerrado,14,1260000,63000.0
+Verónica Marina Galvis,Champagne,120000,San Joaquín,María Rivera Vargas,2025-08-14,cancelado,7,840000,42000.0
+Fidel Fuentes Pabón,Cerveza,4000,Totoró,Luis Orlando Herrera,2025-07-13,cerrado,17,68000,3400.0
+Carlos David Rodríguez Gómez,Aguardiente,25000,Dolores,Hugo Burbano,2025-08-28,cancelado,19,475000,23750.0
+Martha Sandra Zapata Ángel,Vino blanco,55000,Santacruz,Ángela Paola Uribe,2025-07-13,cerrado,12,660000,33000.0
+Carlos Alfredo Mosquera Castro,Cerveza,4000,Guamal,María Rivera Vargas,2025-07-15,cerrado,19,76000,3800.0
+Antonio Diego Soto,Whisky,90000,Juradó,María Rivera Vargas,2025-08-07,pendiente,8,720000,36000.0
+Dario Orjuela Pulido,Vodka,70000,Ocamonte,Nubia Alexandra Villamizar López,2025-09-20,pendiente,19,1330000,66500.0
+María Rivera Restrepo,Vino tinto,60000,López de Micay,Julio Raúl Agudelo,2025-07-06,cancelado,19,1140000,57000.0
+Karen Gallego Jaimes,Tequila,85000,Páez,Julio Raúl Agudelo,2025-08-17,cancelado,11,935000,46750.0
+María María Correa,Tequila,85000,Buenaventura,Edgar Javier Gómez,2025-07-18,cerrado,10,850000,42500.0
+Edith Arenas Gutiérrez,Cerveza,4000,Güepsa,Roger Juan García Franco,2025-08-25,cancelado,2,8000,400.0
+Nancy Romero,Vodka,70000,Córdoba,Yohana Elsa Castro,2025-07-10,pendiente,3,210000,10500.0
+Juan Edinson Hernández Ruiz,Ron,45000,La Peña,María Rivera Vargas,2025-09-17,cancelado,11,495000,24750.0
+Víctor Méndez Murcia,Tequila,85000,Tibaná,Yohana Elsa Castro,2025-08-29,cancelado,3,255000,12750.0
+Paola Hernández,Ron,45000,Cachipay,Alexander Felipe Martínez González,2025-07-23,pendiente,7,315000,15750.0
+Miguel Cristian Moreno,Vodka,70000,Armero,Luis Orlando Herrera,2025-08-01,cerrado,13,910000,45500.0
+Daniel Rojas,Ron,45000,Fresno,Edgar Javier Gómez,2025-07-17,cerrado,13,585000,29250.0
+Mario Óscar Calderón,Champagne,120000,Tena,Roger Juan García Franco,2025-08-04,pendiente,11,1320000,66000.0
+Paola Laura Morales Castro,Champagne,120000,Melgar,Julio Raúl Agudelo,2025-07-12,pendiente,18,2160000,108000.0
+Andrés Jaime Zambrano,Whisky,90000,Hobo,Nubia Alexandra Villamizar López,2025-07-23,pendiente,6,540000,27000.0
+Martín Torres Pérez,Champagne,120000,Carmen del Darién,Roger Juan García Franco,2025-08-28,pendiente,7,840000,42000.0
+Gladys Vargas Castrillón,Aguardiente,25000,Rionegro,Hugo Burbano,2025-08-18,cerrado,11,275000,13750.0
+Estefanía Galindo,Ginebra,65000,Piojó,Edgar Javier Gómez,2025-09-08,cerrado,4,260000,13000.0
+Martha Flórez Muñoz,Tequila,85000,Buriticá,Yohana Elsa Castro,2025-07-31,cancelado,12,1020000,51000.0
+Francy Cardona,Vino blanco,55000,Tadó,Alexander Felipe Martínez González,2025-09-20,cancelado,2,110000,5500.0
+Claudia Castillo Álvarez,Vodka,70000,La Jagua del Pilar,Roger Juan García Franco,2025-08-08,cancelado,10,700000,35000.0
+Luis Germán Silva,Aguardiente,25000,San Fernando,Ángela Paola Uribe,2025-09-06,cancelado,17,425000,21250.0
+Kelly Laura Rojas Bravo,Champagne,120000,Melgar,Hugo Burbano,2025-08-02,pendiente,17,2040000,102000.0
+Nelson Arrieta,Whisky,90000,Ancuya,Julio Raúl Agudelo,2025-09-09,cerrado,7,630000,31500.0
+Natalia Mayerly Castillo,Aguardiente,25000,Somondoco,Ángela Paola Uribe,2025-07-02,pendiente,7,175000,8750.0
+María Serna,Ron,45000,Quibdó,Yohana Elsa Castro,2025-07-31,pendiente,14,630000,31500.0
+Angie María Quintero Torres,Whisky,90000,Manta,Edgar Javier Gómez,2025-09-16,cancelado,4,360000,18000.0
+Leonor Salazar Patiño,Whisky,90000,Ayapel,Alexander Felipe Martínez González,2025-07-17,cerrado,7,630000,31500.0
+Josefina Leonor Rodríguez Rueda,Tequila,85000,Tocancipá,Luis Orlando Herrera,2025-09-23,cerrado,14,1190000,59500.0
+Daniela Erika Castellanos,Cerveza,4000,Chipatá,Roger Juan García Franco,2025-09-02,cancelado,10,40000,2000.0
+Eugenia Mayerly Correa Arias,Champagne,120000,Recetor,Luis Orlando Herrera,2025-08-31,pendiente,15,1800000,90000.0
+Nelson Antonio Gómez Moreno,Ron,45000,San Sebastián de Buenavista,Yohana Elsa Castro,2025-09-16,cerrado,19,855000,42750.0
+Alfredo Páez Cárdenas,Vino blanco,55000,Guatapé,Edgar Javier Gómez,2025-07-01,cancelado,4,220000,11000.0
+Leonor Angélica Becerra,Vino tinto,60000,La Vega,Roger Juan García Franco,2025-08-19,cerrado,15,900000,45000.0
+Yolanda Sandra Henao,Cerveza,4000,Gama,Yohana Elsa Castro,2025-08-16,cerrado,12,48000,2400.0
+Carlos Camilo Meza,Whisky,90000,Venadillo,Yohana Elsa Castro,2025-08-12,pendiente,14,1260000,63000.0
+Diego Alfonso Cárdenas Pérez,Ron,45000,Bugalagrande,Edgar Javier Gómez,2025-09-23,cerrado,13,585000,29250.0
+Liliana Yohana Gómez,Champagne,120000,Socotá,Hugo Burbano,2025-09-06,cerrado,18,2160000,108000.0
+David Obando,Vino blanco,55000,Yarumal,María Rivera Vargas,2025-09-23,cancelado,12,660000,33000.0
+Manuela Leydi Mendoza Ramírez,Champagne,120000,Amagá,Ángela Paola Uribe,2025-07-20,pendiente,13,1560000,78000.0
+Carlos Jorge Ramírez,Ginebra,65000,Támesis,Edgar Javier Gómez,2025-08-31,pendiente,17,1105000,55250.0
+Esteban Díaz,Tequila,85000,Pueblo Nuevo,Edgar Javier Gómez,2025-08-15,pendiente,14,1190000,59500.0
+Julián Daniel Burbano Morales,Ron,45000,Simití,Ángela Paola Uribe,2025-08-04,pendiente,5,225000,11250.0
+Camila Gutiérrez,Vino blanco,55000,Sasaima,María Rivera Vargas,2025-07-27,cancelado,13,715000,35750.0
+Lucía Angie Flórez,Vino blanco,55000,Yarumal,Roger Juan García Franco,2025-09-21,cancelado,16,880000,44000.0
+Carolina Patricia Hernández,Cerveza,4000,Santuario,Nubia Alexandra Villamizar López,2025-07-23,pendiente,13,52000,2600.0
+Rosa Carmen Rodríguez,Tequila,85000,Oiba,Nubia Alexandra Villamizar López,2025-08-14,pendiente,13,1105000,55250.0
+Miguel Camilo Ávila Soto,Vino tinto,60000,Sotaquirá,Luis Orlando Herrera,2025-08-31,cancelado,19,1140000,57000.0
+Albeiro Juan Barreto Mosquera,Whisky,90000,Dabeiba,Julio Raúl Agudelo,2025-07-16,cancelado,9,810000,40500.0
+Alexis Torres Sánchez,Cerveza,4000,Santander de Quilichao,Ángela Paola Uribe,2025-08-01,pendiente,3,12000,600.0
+Cecilia Katerine Cano Rincón,Vodka,70000,Puerto Gaitán,María Rivera Vargas,2025-08-10,cancelado,9,630000,31500.0
+Isaac William Bernal,Tequila,85000,Barichara,Nubia Alexandra Villamizar López,2025-09-20,pendiente,4,340000,17000.0
+Wilson Córdoba Rodríguez,Vino tinto,60000,Pijao,Julio Raúl Agudelo,2025-07-11,cancelado,13,780000,39000.0
+Wilmer Martínez,Vino blanco,55000,Ibagué,Nubia Alexandra Villamizar López,2025-07-27,cerrado,18,990000,49500.0
+Sandra Suárez Vargas,Aguardiente,25000,Ciénaga,Julio Raúl Agudelo,2025-08-16,pendiente,12,300000,15000.0
+Isidro Valencia Muñoz,Ginebra,65000,Manizales,Julio Raúl Agudelo,2025-08-25,cerrado,8,520000,26000.0
+Andrea Ana Fonseca Álvarez,Tequila,85000,Gámbita,Julio Raúl Agudelo,2025-09-05,pendiente,6,510000,25500.0
+Edinson Duarte,Whisky,90000,La Paz,Roger Juan García Franco,2025-07-25,pendiente,17,1530000,76500.0
+Enrique Fernández,Ginebra,65000,San Pelayo,Alexander Felipe Martínez González,2025-07-17,cancelado,13,845000,42250.0
+Emilio Manuel Rodríguez,Champagne,120000,Pácora,Luis Orlando Herrera,2025-08-30,cerrado,18,2160000,108000.0
+María Laura Ocampo,Ginebra,65000,Corozal,Julio Raúl Agudelo,2025-08-25,cerrado,11,715000,35750.0
+Danny Rafael Castrillón,Tequila,85000,Los Patios,Luis Orlando Herrera,2025-07-16,cancelado,4,340000,17000.0
+Javier José Arias,Aguardiente,25000,Magangué,Nubia Alexandra Villamizar López,2025-07-24,pendiente,4,100000,5000.0
+María Sánchez,Ginebra,65000,Líbano,María Rivera Vargas,2025-08-01,cancelado,8,520000,26000.0
